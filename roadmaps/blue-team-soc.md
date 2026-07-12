@@ -14,7 +14,7 @@ Trilha para atuar em defesa: monitoramento, detecção e resposta. Cursos gratui
 **Competências:** redes, endpoints, conceitos de ameaça. **Avance quando:** entender o caminho de um ataque de rede.
 
 ## Nível 2 — Operações de SOC (🟡 ~4–6 semanas)
-1. [Fundamentals of SOC](https://www.paloaltonetworks.com/cyberpedia/free-cybersecurity-education-courses) — Palo Alto
+1. [Fundamentals of SOC](https://www.paloaltonetworks.com/services/education) — Palo Alto
 2. [Blue Team Junior Analyst Pathway](https://www.securityblue.team/courses/blue-team-junior-analyst-pathway-bundle) — Security Blue Team
 3. [Defensive Security Operations](https://app.cybrary.it/browse/course/defensive-security-operations) — Cybrary
 

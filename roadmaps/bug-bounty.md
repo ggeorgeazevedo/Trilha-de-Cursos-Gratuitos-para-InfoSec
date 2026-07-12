@@ -9,7 +9,7 @@ Trilha para começar a caçar vulnerabilidades e reportar em programas de bug bo
 ## Nível 1 — Base (🟢 ~4 semanas)
 1. [Introdução à Cibersegurança](https://www.netacad.com/pt/courses/introduction-to-cybersecurity?courseLang=pt-BR) — Cisco
 2. [Cyber Security 101](https://tryhackme.com/path/outline/introtocyber) — TryHackMe
-3. [Linux 100: Fundamentals](https://academy.tcm-sec.com/p/linux-fundamentals) — TCM Security
+3. [Linux 100: Fundamentals](https://tcm-sec.com/academy/linux-100-fundamentals/) — TCM Security
 
 **Competências:** web, HTTP, Linux. **Avance quando:** entender como uma requisição web funciona.
 

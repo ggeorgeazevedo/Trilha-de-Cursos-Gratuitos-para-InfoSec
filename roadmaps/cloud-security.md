@@ -8,13 +8,12 @@ Trilha para proteger workloads em nuvem. Cursos gratuitos da [lista principal](.
 
 ## Nível 1 — Fundamentos de Cloud (🟢 ~3–4 semanas)
 1. [Cloud Fundamentals](https://www.eucapacito.com.br/cursos/cloud-fundamentals/) — FIAP
-2. [Primeiros passos com AWS](https://web.dio.me/course/primeiros-passos-com-aws/learning/726666b9-d62e-4957-9cab-2ce3aca2e3fa/) — DIO
 3. [AWS Skill Builder](https://skillbuilder.aws/) / [Google Cloud Skills Boost](https://www.cloudskillsboost.google/)
 
 **Competências:** modelos de nuvem, responsabilidade compartilhada, serviços core. **Avance quando:** entender IAM, redes e storage de um provedor.
 
 ## Nível 2 — Segurança em Nuvem (🟡 ~4–6 semanas)
-1. [Fundamentals of Cloud Security](https://www.paloaltonetworks.com/cyberpedia/free-cybersecurity-education-courses) — Palo Alto
+1. [Fundamentals of Cloud Security](https://www.paloaltonetworks.com/services/education) — Palo Alto
 2. [Security, Compliance, and Identity Fundamentals (SC-900)](https://learn.microsoft.com/training/browse/?terms=SC-900) — Microsoft Learn
 3. [Microsoft Learn — Segurança (Azure)](https://learn.microsoft.com/training/browse/?terms=security&products=azure) — Microsoft Learn
 

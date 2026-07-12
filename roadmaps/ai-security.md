@@ -8,7 +8,7 @@ Trilha para proteger aplicações com IA/LLM: prompt injection, RAG, agentes e M
 
 ## Nível 1 — Base de AppSec (🟢 ~3–4 semanas)
 1. [OWASP Top 10](https://owasp.org/www-project-top-ten/) — OWASP
-2. [AI 100: Fundamentals](https://academy.tcm-sec.com/p/ai-100-fundamentals) — TCM Security
+2. [AI 100: Fundamentals](https://tcm-sec.com/academy/ai-100-fundamentals/) — TCM Security
 3. [Developing Secure Software (LFD121)](https://openssf.org/training/courses/) — OpenSSF
 
 **Competências:** falhas de aplicação, conceitos de IA, secure coding. **Avance quando:** entender o fluxo de uma aplicação com LLM.

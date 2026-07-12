@@ -69,7 +69,7 @@ Reunir num só lugar uma trilha completa para **qualquer pessoa aprender Cyber S
 | [Primeiros Passos em Tecnologia](https://www.ev.org.br/trilhas-de-conhecimento/primeiros-passos-em-tecnologia) | Fundação Bradesco | 🇧🇷 | 🟢 | ✅ | 💯 |
 | [Fundamentos de TI: Hardware e Software](https://www.ev.org.br/cursos/fundamentos-de-ti-hardware-e-software) | Fundação Bradesco | 🇧🇷 | 🟢 | ✅ | 💯 |
 | [Linux Fundamentos](https://www.eucapacito.com.br/curso-ec/linux-fundamentos/) | FIAP / EuCapacito | 🇧🇷 | 🟢 | ✅ | 💯 |
-| [Linux 100: Fundamentals](https://academy.tcm-sec.com/p/linux-fundamentals) | TCM Security | 🇺🇸 | 🟢 | ✅ | 💯 |
+| [Linux 100: Fundamentals](https://tcm-sec.com/academy/linux-100-fundamentals/) | TCM Security | 🇺🇸 | 🟢 | ✅ | 💯 |
 | [Introduction to Linux (LFS101)](https://training.linuxfoundation.org/training/introduction-to-linux/) | Linux Foundation | 🇺🇸 | 🟢 | ❌ | 💯 |
 
 ### Redes
@@ -80,7 +80,7 @@ Reunir num só lugar uma trilha completa para **qualquer pessoa aprender Cyber S
 | [Dispositivos de Rede e Configuração Inicial](https://www.netacad.com/pt/courses/networking-devices-and-initial-configuration?courseLang=pt-BR) | Cisco Networking Academy | 🇧🇷 | 🟢 | ✅ | 💯 |
 | [Introdução à IoT e à Transformação Digital](https://www.netacad.com/pt/courses/introduction-iot?courseLang=pt-BR) | Cisco Networking Academy | 🇧🇷 | 🟢 | ✅ | 💯 |
 | [Network Basics](https://app.cybrary.it/browse/course/network-fundamentals-v2) | Cybrary | 🇺🇸 | 🟢 | — | 🔓 |
-| [Fundamentals of Network Security](https://www.paloaltonetworks.com/cyberpedia/free-cybersecurity-education-courses) | Palo Alto Networks | 🇺🇸 | 🟢 | ✅ | 💯 |
+| [Fundamentals of Network Security](https://www.paloaltonetworks.com/services/education) | Palo Alto Networks | 🇺🇸 | 🟢 | ✅ | 💯 |
 
 ### Programação
 
@@ -93,20 +93,17 @@ Reunir num só lugar uma trilha completa para **qualquer pessoa aprender Cyber S
 | [Crie um site com HTML, CSS e JavaScript](https://www.ev.org.br/cursos/crie-um-site-simples-usando-html-css-e-javascript) | Fundação Bradesco | 🇧🇷 | 🟢 | ✅ | 💯 |
 | [Aprendendo com Python](https://www.escolavirtual.gov.br/curso/629) | Escola Virtual Gov (ENAP) | 🇧🇷 | 🟢 | ✅ | 💯 |
 | [Intro to Python](https://app.cybrary.it/browse/course/python) | Cybrary | 🇺🇸 | 🟢 | — | 🔓 |
-| [Primeiros Passos para Desenvolvimento Web](https://web.dio.me/course/primeiros-passos-para-desenvolvimento-web/learning/9a77b82b-03d2-413f-a28b-18ac6c5fa725) | DIO | 🇧🇷 | 🟢 | ✅ | 💯 |
 | [CS50: Introduction to Computer Science](https://cs50.harvard.edu/x/) | Harvard University | 🇺🇸 | 🟢 | 🎧 | 🎧 |
 | [CC50: Introdução à Ciência da Computação](https://materiais.napratica.org.br/cc50) | Fundação Estudar (CS50 PT) | 🇧🇷 | 🟢 | 🎧 | 🎧 |
-| [Programming 100: Fundamentals](https://academy.tcm-sec.com/p/programming-100-fundamentals) | TCM Security | 🇺🇸 | 🟢 | ✅ | 💯 |
+| [Programming 100: Fundamentals](https://tcm-sec.com/academy/programming-100-fundamentals/) | TCM Security | 🇺🇸 | 🟢 | ✅ | 💯 |
 
 ### Cloud & Geral
 
 | Curso | Fornecedor | Idioma | Nível | Cert. | Tipo |
 |---|---|:--:|:--:|:--:|:--:|
 | [Cloud Fundamentals, Administration and Solution Architect](https://www.eucapacito.com.br/cursos/cloud-fundamentals/) | FIAP / EuCapacito | 🇧🇷 | 🟢 | ✅ | 💯 |
-| [Primeiros passos com AWS](https://web.dio.me/course/primeiros-passos-com-aws/learning/726666b9-d62e-4957-9cab-2ce3aca2e3fa/) | DIO | 🇧🇷 | 🟢 | ✅ | 💯 |
-| [Introdução prática à computação em nuvem usando AWS](https://web.dio.me/course/Introducao-pratica-a-computacao-em-nuvem-usando-AWS/learning/e5310041-3a80-44d5-bd22-ebc4ff548c67/) | DIO | 🇧🇷 | 🟢 | ✅ | 💯 |
-| [Practical Help Desk](https://academy.tcm-sec.com/p/practical-help-desk) | TCM Security | 🇺🇸 | 🟢 | ✅ | 💯 |
-| [Soft Skills for the Job Market](https://academy.tcm-sec.com/p/soft-skills-for-the-job-market) | TCM Security | 🇺🇸 | 🟢 | ✅ | 💯 |
+| [Practical Help Desk](https://tcm-sec.com/academy/practical-help-desk/) | TCM Security | 🇺🇸 | 🟢 | ✅ | 💯 |
+| [Soft Skills for the Job Market](https://tcm-sec.com/academy/soft-skills-for-the-job-market/) | TCM Security | 🇺🇸 | 🟢 | ✅ | 💯 |
 
 ---
 
@@ -126,7 +123,7 @@ Reunir num só lugar uma trilha completa para **qualquer pessoa aprender Cyber S
 |---|---|:--:|:--:|:--:|:--:|
 | [Introdução à Cibersegurança](https://www.netacad.com/pt/courses/introduction-to-cybersecurity?courseLang=pt-BR) | Cisco Networking Academy | 🇧🇷 | 🟢 | ✅ | 💯 |
 | [Certified in Cybersecurity (CC)](https://www.isc2.org/landing/1MCC) | ISC² | 🇺🇸 | 🟢 | ✅ | 💯 |
-| [Practical Security Fundamentals](https://academy.tcm-sec.com/p/practical-security-fundamentals) | TCM Security | 🇺🇸 | 🟢 | ✅ | 💯 |
+| [Practical Security Fundamentals](https://tcm-sec.com/academy/practical-security-fundamentals/) | TCM Security | 🇺🇸 | 🟢 | ✅ | 💯 |
 | [Segurança em Tecnologia da Informação](https://www.ev.org.br/cursos/seguranca-em-tecnologia-da-informacao) | Fundação Bradesco | 🇧🇷 | 🟢 | ✅ | 💯 |
 | [CyberSecurity](https://www.eucapacito.com.br/cursos/cybersecurity/) | FIAP / EuCapacito | 🇧🇷 | 🟢 | ✅ | 💯 |
 | [Segurança da Informação para Todos](https://www.escolavirtual.gov.br/curso/1256) | Escola Virtual Gov (ENAP) | 🇧🇷 | 🟢 | ✅ | 💯 |
@@ -190,7 +187,7 @@ Reunir num só lugar uma trilha completa para **qualquer pessoa aprender Cyber S
 
 | Curso | Fornecedor | Idioma | Nível | Cert. | Tipo |
 |---|---|:--:|:--:|:--:|:--:|
-| [Fundamentals of SOC](https://www.paloaltonetworks.com/cyberpedia/free-cybersecurity-education-courses) | Palo Alto Networks | 🇺🇸 | 🟢 | ✅ | 💯 |
+| [Fundamentals of SOC](https://www.paloaltonetworks.com/services/education) | Palo Alto Networks | 🇺🇸 | 🟢 | ✅ | 💯 |
 | [Blue Team Junior Analyst Pathway](https://www.securityblue.team/courses/blue-team-junior-analyst-pathway-bundle) | Security Blue Team | 🇺🇸 | 🟢 | ✅ | 🔓 |
 | [Defensive Security Operations](https://app.cybrary.it/browse/course/defensive-security-operations) | Cybrary | 🇺🇸 | 🟡 | — | 🔓 |
 | [Defensive Security and Cyber Risk](https://app.cybrary.it/browse/course/defensive-security-and-cyber-risk) | Cybrary | 🇺🇸 | 🟡 | — | 🔓 |
@@ -271,7 +268,7 @@ Reunir num só lugar uma trilha completa para **qualquer pessoa aprender Cyber S
 
 | Curso | Fornecedor | Idioma | Nível | Cert. | Tipo |
 |---|---|:--:|:--:|:--:|:--:|
-| [Fundamentals of Cloud Security](https://www.paloaltonetworks.com/cyberpedia/free-cybersecurity-education-courses) | Palo Alto Networks | 🇺🇸 | 🟢 | ✅ | 💯 |
+| [Fundamentals of Cloud Security](https://www.paloaltonetworks.com/services/education) | Palo Alto Networks | 🇺🇸 | 🟢 | ✅ | 💯 |
 | [Microsoft Learn — Segurança (Azure)](https://learn.microsoft.com/training/browse/?products=azure&subjects=security) | Microsoft Learn | 🇺🇸 | 🟢 | 🎧 | 💯 |
 | [Google Cloud Skills Boost](https://www.cloudskillsboost.google/) | Google Cloud | 🇺🇸 | 🟢 | 🔓 | 🔓 |
 | [AWS Skill Builder](https://skillbuilder.aws/) | AWS | 🇺🇸 | 🟢 | 🔓 | 🔓 |
@@ -294,7 +291,7 @@ Reunir num só lugar uma trilha completa para **qualquer pessoa aprender Cyber S
 | [Building Security into AI](https://www.apisecuniversity.com/courses/building-security-into-ai) | APIsec University | 🇺🇸 | 🟡 | ✅ | 💯 |
 | [Securing LLM & NLP APIs](https://www.apisecuniversity.com/courses/securing-llm-nlp-apis) | APIsec University | 🇺🇸 | 🟡 | ✅ | 💯 |
 | [MCP Security Fundamentals](https://www.apisecuniversity.com/courses/mcp-security-fundamentals) | APIsec University | 🇺🇸 | 🟡 | ✅ | 💯 |
-| [AI 100: Fundamentals](https://academy.tcm-sec.com/p/ai-100-fundamentals) | TCM Security | 🇺🇸 | 🟢 | ✅ | 💯 |
+| [AI 100: Fundamentals](https://tcm-sec.com/academy/ai-100-fundamentals/) | TCM Security | 🇺🇸 | 🟢 | ✅ | 💯 |
 
 ---
 

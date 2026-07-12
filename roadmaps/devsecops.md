@@ -7,9 +7,8 @@ Trilha para integrar segurança ao ciclo de desenvolvimento (shift-left). Cursos
 ---
 
 ## Nível 1 — Base técnica (🟢 ~3–4 semanas)
-1. [Linux 100: Fundamentals](https://academy.tcm-sec.com/p/linux-fundamentals) — TCM Security
+1. [Linux 100: Fundamentals](https://tcm-sec.com/academy/linux-100-fundamentals/) — TCM Security
 2. [Fundamentos do Python 1](https://www.netacad.com/pt/courses/python-essentials-1?courseLang=pt-BR) — Cisco
-3. [Primeiros Passos para Desenvolvimento Web](https://web.dio.me/course/primeiros-passos-para-desenvolvimento-web/learning/9a77b82b-03d2-413f-a28b-18ac6c5fa725) — DIO
 
 **Competências:** Linux, scripting, Git/CI básico. **Avance quando:** conseguir montar um pipeline simples.
 

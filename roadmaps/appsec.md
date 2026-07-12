@@ -11,7 +11,7 @@ Trilha para sair do zero em segurança de aplicações até um nível pronto par
 **Objetivo:** entender como software, redes e Linux funcionam antes de quebrá-los.
 
 1. [Introdução à Cibersegurança](https://www.netacad.com/pt/courses/introduction-to-cybersecurity?courseLang=pt-BR) — Cisco
-2. [Linux 100: Fundamentals](https://academy.tcm-sec.com/p/linux-fundamentals) — TCM Security
+2. [Linux 100: Fundamentals](https://tcm-sec.com/academy/linux-100-fundamentals/) — TCM Security
 3. [Fundamentos do Python 1](https://www.netacad.com/pt/courses/python-essentials-1?courseLang=pt-BR) — Cisco
 
 **Competências:** conceitos de segurança, linha de comando Linux, lógica de programação.
