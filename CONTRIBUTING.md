@@ -21,7 +21,8 @@ trilha é uma decisão pedagógica, e ela custa o tempo de estudo de outra pesso
 
 Um link que responde HTTP 200 não prova nada sobre gratuidade. Foi exatamente
 assim que este repositório recomendou por meses uma certificação que já tinha
-deixado de ser grátis. **Nenhuma automação pega isso.** Você pega.
+deixado de ser grátis. **Nenhuma automação pega isso** — nem o link check, nem o vigia de
+redirecionamento. Você pega.
 
 ---
 
@@ -135,7 +136,8 @@ Por isso o peso mora na trilha, e nunca no catálogo.
 
 | Workflow | Pergunta que ele responde |
 |---|---|
-| `link-check` | As URLs abrem? *(aceita só 2xx, 301 e 308 — 302 e 403 escondem mudança de marca e paywall)* |
+| `link-check` | **A URL ainda existe?** Só isso. Aceita 302, 307, 403 e 429 de propósito: redirecionar por idioma e bloquear runner de CI é comportamento normal, e reprovar neles gera falso positivo em massa |
+| `redirect-watch` | **Algum recurso mudou de domínio?** Compara o host final com o de origem — é o sinal real de rebranding. Informativo, roda semanalmente, nunca reprova PR |
 | `consistency` | `CATALOG.md` está em dia com o YAML? Toda trilha cita recursos que existem no catálogo? Alguma trilha passou de 6 Must? Alguma trilha depende de um recurso `a_validar`? |
 
 Toda contribuição passa por revisão. Seja gentil, específico e cite a fonte

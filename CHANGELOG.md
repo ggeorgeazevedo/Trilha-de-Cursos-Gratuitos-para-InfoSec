@@ -3,6 +3,30 @@
 Todas as mudanças relevantes deste projeto são documentadas aqui.
 O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
+## [2.0.1] — 2026-08-25
+
+### Corrigido
+
+- **`link-check` voltou a aceitar 302, 307, 403 e 429.** A versão 2.0.0 tinha
+  apertado a lista para `200,206,301,308` com a intenção de detectar
+  rebranding — mas código HTTP não distingue "mudou de dono" de "redirecionou
+  por idioma". Cisco, Microsoft Learn e LetsDefend redirecionam por locale ou
+  login; PortSwigger e TCM devolvem 403 para runner de CI. O resultado foram
+  dezenas de falsos positivos, que é pior que não ter verificação: ensina o
+  mantenedor a ignorar o badge.
+
+### Adicionado
+
+- **`redirect-watch`** — o verificador certo para o problema que o `--accept`
+  apertado tentava resolver. Compara o **host final** com o host de origem, que
+  é o sinal real de rebranding (`securityblue.team -> centri.org`,
+  `cloudskillsboost.google -> skills.google`). Roda semanalmente, publica um
+  relatório no resumo da execução e **nunca reprova um PR** — mudança de
+  domínio às vezes é rebranding e às vezes é só um CDN, e essa diferença exige
+  julgamento humano.
+
+---
+
 ## [2.0.0] — 2026-08-25
 
 Reestruturação a partir de uma auditoria completa do repositório. O diagnóstico

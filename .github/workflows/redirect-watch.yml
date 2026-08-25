@@ -1,0 +1,40 @@
+name: Vigia de redirecionamento
+
+# O link check aceita 302 e 307 de propósito — redirecionar por idioma ou região
+# é normal. Mas existe um tipo de redirecionamento que NÃO é normal: quando o
+# host de destino é diferente do host de origem. Isso quase sempre significa que
+# o fornecedor mudou de marca, foi adquirido, ou jogou o curso para uma página
+# genérica.
+#
+# Foi exatamente assim que dois recursos ficaram meses apontando para o lugar
+# errado com o badge verde:
+#   securityblue.team      -> centri.org
+#   cloudskillsboost.google -> skills.google
+#
+# Este job procura só por isso. Ele é INFORMATIVO: nunca reprova um PR, porque
+# uma mudança de domínio precisa de julgamento humano (às vezes é só um CDN).
+# O resultado sai no resumo da execução.
+
+on:
+  schedule:
+    - cron: "0 9 * * 1"
+  workflow_dispatch:
+
+jobs:
+  redirects:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependências
+        run: pip install pyyaml
+
+      - name: Procurar mudanças de domínio
+        run: python3 scripts/check_redirects.py >> "$GITHUB_STEP_SUMMARY"

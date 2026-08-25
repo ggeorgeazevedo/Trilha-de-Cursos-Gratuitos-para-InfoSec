@@ -9,6 +9,23 @@ on:
     - cron: "0 8 * * 1"
   workflow_dispatch:
 
+# Este workflow responde UMA pergunta: "a URL ainda existe?".
+#
+# Ele NÃO consegue responder "o curso continua gratuito?" nem "o fornecedor
+# mudou de dono?" — nenhum código HTTP carrega essa informação. Para isso o
+# repositório usa dois mecanismos humanos:
+#   • o campo `validado` em data/courses.yml (data em que alguém confirmou a
+#     gratuidade na fonte oficial)
+#   • o issue template "curso virou pago"
+#
+# A lista de aceitação é deliberadamente tolerante: 302/307 são o comportamento
+# normal de quem redireciona por idioma ou região (Cisco, Microsoft Learn), e
+# 403/429 é o que muitos fornecedores devolvem para um runner de CI (Cloudflare,
+# rate limit, página atrás de login). Reprovar nesses códigos gera falso
+# positivo em massa e ensina o mantenedor a ignorar o badge — que é pior do que
+# não ter badge.
+#
+# O que sobra e realmente reprova: 404, 410, DNS que não resolve, timeout.
 jobs:
   linkcheck:
     runs-on: ubuntu-latest
@@ -16,35 +33,12 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      # Aceitamos apenas 2xx e redirecionamentos permanentes (301/308).
-      #
-      # 302/307 ficaram DE FORA de propósito: um redirecionamento temporário é
-      # exatamente o que acontece quando um fornecedor muda de marca ou joga o
-      # curso para uma página genérica. Foi assim que "Security Blue Team ->
-      # Centri" e "cloudskillsboost.google -> skills.google" passaram meses sem
-      # ser notados, com o badge verde.
-      #
-      # 403 também saiu: página bloqueada por Cloudflare, geobloqueio ou paywall
-      # NÃO é um link saudável. Se um fornecedor legítimo devolver 403 para o
-      # runner, adicione o host em --exclude com um comentário explicando.
       - name: Verificar links (lychee)
         uses: lycheeverse/lychee-action@v2
         with:
           args: >-
             --verbose --no-progress --max-concurrency 8
-            --accept 200,206,301,308
-            --exclude-path ./CATALOG.md
+            --accept 200,206,301,302,307,308,403,429
+            --max-retries 2 --timeout 30
             './**/*.md'
           fail: true
-
-      # CATALOG.md é gerado e contém todos os links do catálogo, inclusive os
-      # marcados "a validar", que podem responder 403 por exigirem login.
-      # Verificamos esses links em modo informativo, sem reprovar o build.
-      - name: Verificar links do catálogo (informativo)
-        uses: lycheeverse/lychee-action@v2
-        with:
-          args: >-
-            --verbose --no-progress --max-concurrency 8
-            --accept 200,206,301,302,307,308,403,429
-            './CATALOG.md'
-          fail: false
