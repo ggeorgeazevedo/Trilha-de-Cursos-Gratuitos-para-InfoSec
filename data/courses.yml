@@ -1,0 +1,2180 @@
+# ============================================================================
+#  FONTE ÚNICA DE VERDADE do catálogo.
+#
+#  CATALOG.md é GERADO a partir deste arquivo. Não edite CATALOG.md à mão.
+#      python3 scripts/build_catalog.py
+#
+#  Campos:
+#    id           slug único, usado pelas trilhas em paths/ para referenciar
+#    nome         nome oficial do recurso
+#    fornecedor   quem publica
+#    url          link direto e específico (nunca uma home ou uma busca)
+#    papel        curso | lab | referencia | plataforma
+#                 curso       -> tem começo, meio e fim; você conclui
+#                 lab         -> você faz, não assiste
+#                 referencia  -> você consulta, nunca termina
+#                 plataforma  -> catálogo de terceiros, não um item
+#    idioma       pt | en | es  (lista)
+#    nivel        iniciante | intermediario | avancado   (omitir em referencia/plataforma)
+#    cert         sim | nao | varia
+#    tipo         gratuito | audit | freemium
+#    horas        número aproximado — OMITA se não puder confirmar. Não invente.
+#    categoria    agrupamento no catálogo
+#    tags         busca
+#    validado     AAAA-MM-DD em que a GRATUIDADE foi confirmada na fonte oficial
+#                 (não é a data em que o link respondeu — é a data em que
+#                  alguém confirmou que continua grátis)
+#    aviso        texto de alerta exibido no catálogo
+#    status       ok | a_validar   (a_validar aparece no catálogo com aviso e
+#                                   nunca pode ser citado como Must numa trilha)
+# ============================================================================
+
+# ---------------------------------------------------------------- fundamentos
+- id: bradesco-primeiros-passos-tecnologia
+  nome: Primeiros Passos em Tecnologia
+  fornecedor: Fundação Bradesco
+  url: https://www.ev.org.br/trilhas-de-conhecimento/primeiros-passos-em-tecnologia
+  papel: curso
+  idioma: [pt]
+  nivel: iniciante
+  cert: sim
+  tipo: gratuito
+  categoria: fundamentos
+  tags: [ti, introducao]
+  validado: 2026-07-12
+
+- id: bradesco-fundamentos-ti
+  nome: "Fundamentos de TI: Hardware e Software"
+  fornecedor: Fundação Bradesco
+  url: https://www.ev.org.br/cursos/fundamentos-de-ti-hardware-e-software
+  papel: curso
+  idioma: [pt]
+  nivel: iniciante
+  cert: sim
+  tipo: gratuito
+  categoria: fundamentos
+  tags: [ti, hardware]
+  validado: 2026-07-12
+
+- id: tcm-practical-help-desk
+  nome: "Practical Help Desk"
+  fornecedor: TCM Security
+  url: https://tcm-sec.com/academy/practical-help-desk/
+  papel: curso
+  idioma: [en]
+  nivel: iniciante
+  cert: sim
+  tipo: gratuito
+  categoria: fundamentos
+  tags: [helpdesk, suporte, carreira]
+  validado: 2026-07-12
+
+- id: tcm-soft-skills
+  nome: "Soft Skills for the Job Market"
+  fornecedor: TCM Security
+  url: https://tcm-sec.com/academy/soft-skills-for-the-job-market/
+  papel: curso
+  idioma: [en]
+  nivel: iniciante
+  cert: sim
+  tipo: gratuito
+  categoria: fundamentos
+  tags: [carreira, entrevista]
+  validado: 2026-07-12
+
+# ---------------------------------------------------------------------- redes
+- id: cisco-networking-basics
+  nome: Conceitos Básicos de Redes
+  fornecedor: Cisco Networking Academy
+  url: https://www.netacad.com/pt/courses/networking-basics?courseLang=pt-BR
+  papel: curso
+  idioma: [pt]
+  nivel: iniciante
+  cert: sim
+  tipo: gratuito
+  horas: 25
+  categoria: redes
+  tags: [redes, tcpip, core]
+  validado: 2026-07-12
+
+- id: cisco-networking-devices
+  nome: Dispositivos de Rede e Configuração Inicial
+  fornecedor: Cisco Networking Academy
+  url: https://www.netacad.com/pt/courses/networking-devices-and-initial-configuration?courseLang=pt-BR
+  papel: curso
+  idioma: [pt]
+  nivel: iniciante
+  cert: sim
+  tipo: gratuito
+  categoria: redes
+  tags: [redes, switch, roteador]
+  validado: 2026-07-12
+
+- id: cisco-iot
+  nome: Introdução à IoT e à Transformação Digital
+  fornecedor: Cisco Networking Academy
+  url: https://www.netacad.com/pt/courses/introduction-iot?courseLang=pt-BR
+  papel: curso
+  idioma: [pt]
+  nivel: iniciante
+  cert: sim
+  tipo: gratuito
+  categoria: redes
+  tags: [iot]
+  validado: 2026-07-12
+
+- id: cloudflare-learning
+  nome: Cloudflare Learning Center
+  fornecedor: Cloudflare
+  url: https://www.cloudflare.com/learning/
+  papel: referencia
+  idioma: [en, es, pt]
+  cert: nao
+  tipo: gratuito
+  categoria: redes
+  tags: [dns, tls, ddos, http, cdn]
+  validado: 2026-08-25
+  aviso: "Melhor explicador gratuito de DNS, TLS, DDoS e HTTP em linguagem acessível. Use para desatolar um conceito, não como curso."
+
+- id: wireshark-docs
+  nome: Wireshark — Guia do Usuário e capturas de exemplo
+  fornecedor: Wireshark Foundation
+  url: https://www.wireshark.org/docs/
+  papel: referencia
+  idioma: [en]
+  cert: nao
+  tipo: gratuito
+  categoria: redes
+  tags: [wireshark, pcap, analise-de-trafego]
+  validado: 2026-08-25
+  aviso: "Ninguém aprende TCP/IP sem ver um handshake. Baixe uma captura de exemplo e abra."
+
+# ------------------------------------------------------------- sistemas linux
+- id: tcm-linux-100
+  nome: "Linux 100: Fundamentals"
+  fornecedor: TCM Security
+  url: https://tcm-sec.com/academy/linux-100-fundamentals/
+  papel: curso
+  idioma: [en]
+  nivel: iniciante
+  cert: sim
+  tipo: gratuito
+  categoria: linux
+  tags: [linux, terminal, core]
+  validado: 2026-07-12
+
+- id: eucapacito-linux-fundamentos
+  nome: Linux Fundamentos
+  fornecedor: FIAP / EuCapacito
+  url: https://www.eucapacito.com.br/curso-ec/linux-fundamentos/
+  papel: curso
+  idioma: [pt]
+  nivel: iniciante
+  cert: sim
+  tipo: gratuito
+  categoria: linux
+  tags: [linux, terminal, core]
+  validado: 2026-07-12
+
+- id: lf-lfs101
+  nome: Introduction to Linux (LFS101)
+  fornecedor: Linux Foundation
+  url: https://training.linuxfoundation.org/training/introduction-to-linux/
+  papel: curso
+  idioma: [en]
+  nivel: iniciante
+  cert: nao
+  tipo: gratuito
+  categoria: linux
+  tags: [linux]
+  validado: 2026-07-12
+  aviso: "O mais completo dos três — e mesmo assim para no degrau 'usar'. Para pentest e DevSecOps você vai precisar de mais."
+
+- id: overthewire-bandit
+  nome: "OverTheWire — Bandit"
+  fornecedor: OverTheWire
+  url: https://overthewire.org/wargames/bandit/
+  papel: lab
+  idioma: [en]
+  nivel: iniciante
+  cert: nao
+  tipo: gratuito
+  categoria: linux
+  tags: [linux, terminal, ssh, core, pratica]
+  validado: 2026-08-25
+  aviso: "O antídoto do 'fiz três cursos de Linux e não sei usar Linux'. Faça em paralelo com o curso, não depois."
+
+# ----------------------------------------------------------- sistemas windows
+- id: mslearn-adds
+  nome: Active Directory Domain Services
+  fornecedor: Microsoft Learn
+  url: https://learn.microsoft.com/en-us/training/paths/active-directory-domain-services/
+  papel: curso
+  idioma: [en]
+  nivel: intermediario
+  cert: nao
+  tipo: gratuito
+  categoria: windows
+  tags: [windows, active-directory, ad, core]
+  validado: 2026-08-25
+  aviso: "5 módulos. Active Directory é onde a maioria dos alertas de SOC e dos pentests internos acontece."
+
+- id: letsdefend-windows-fundamentals
+  nome: Windows Fundamentals
+  fornecedor: LetsDefend
+  url: https://app.letsdefend.io/training/lessons/windows-fundamentals
+  papel: curso
+  idioma: [en]
+  nivel: iniciante
+  cert: varia
+  tipo: freemium
+  categoria: windows
+  tags: [windows, soc, logs]
+  validado: 2026-08-25
+
+- id: sysinternals
+  nome: "Sysinternals — Process Explorer, Autoruns, Procmon, Sysmon"
+  fornecedor: Microsoft
+  url: https://learn.microsoft.com/en-us/sysinternals/
+  papel: referencia
+  idioma: [en]
+  cert: nao
+  tipo: gratuito
+  categoria: windows
+  tags: [windows, forense, sysmon, ferramentas]
+  validado: 2026-08-25
+
+- id: goad
+  nome: "GOAD — Game of Active Directory"
+  fornecedor: Orange Cyberdefense
+  url: https://github.com/Orange-Cyberdefense/GOAD
+  papel: lab
+  idioma: [en]
+  nivel: intermediario
+  cert: nao
+  tipo: gratuito
+  categoria: windows
+  tags: [active-directory, lab, pentest, blue-team]
+  validado: 2026-08-25
+  aviso: "Laboratório de AD deliberadamente vulnerável (GPL-3.0). NUNCA exponha na internet. A variante MINILAB roda com 2 VMs."
+
+- id: cisco-endpoint-security
+  nome: Segurança de Endpoint
+  fornecedor: Cisco Networking Academy
+  url: https://www.netacad.com/pt/courses/endpoint-security?courseLang=pt-BR
+  papel: curso
+  idioma: [pt]
+  nivel: iniciante
+  cert: sim
+  tipo: gratuito
+  categoria: windows
+  tags: [endpoint, soc, defesa]
+  validado: 2026-07-12
+
+# ---------------------------------------------------------------- programação
+- id: cisco-python-essentials-1
+  nome: Fundamentos do Python 1 (Python Essentials 1)
+  fornecedor: Cisco Networking Academy
+  url: https://www.netacad.com/pt/courses/python-essentials-1?courseLang=pt-BR
+  papel: curso
+  idioma: [pt, es]
+  nivel: iniciante
+  cert: sim
+  tipo: gratuito
+  categoria: programacao
+  tags: [python, programacao]
+  validado: 2026-07-12
+
+- id: solyd-python-basico
+  nome: Python Básico
+  fornecedor: Solyd Offensive Security
+  url: https://solyd.com.br/treinamentos/python-basico/
+  papel: curso
+  idioma: [pt]
+  nivel: iniciante
+  cert: sim
+  tipo: gratuito
+  categoria: programacao
+  tags: [python, programacao]
+  validado: 2026-07-12
+
+- id: tcm-programming-100
+  nome: "Programming 100: Fundamentals"
+  fornecedor: TCM Security
+  url: https://tcm-sec.com/academy/programming-100-fundamentals/
+  papel: curso
+  idioma: [en]
+  nivel: iniciante
+  cert: sim
+  tipo: gratuito
+  categoria: programacao
+  tags: [programacao, python]
+  validado: 2026-07-12
+
+- id: eucapacito-learn-to-program
+  nome: Learn to Program
+  fornecedor: FIAP / EuCapacito
+  url: https://www.eucapacito.com.br/cursos/learn-to-program/
+  papel: curso
+  idioma: [pt]
+  nivel: iniciante
+  cert: sim
+  tipo: gratuito
+  categoria: programacao
+  tags: [programacao, logica]
+  validado: 2026-07-12
+
+- id: cursoemvideo-python-mundo-1
+  nome: Python 3 — Mundo 1
+  fornecedor: Curso em Vídeo
+  url: https://www.cursoemvideo.com/curso/python-3-mundo-1/
+  papel: curso
+  idioma: [pt]
+  nivel: iniciante
+  cert: nao
+  tipo: audit
+  categoria: programacao
+  tags: [python, logica, appsec]
+  validado: 2026-07-12
+
+- id: cursoemvideo-python-mundo-2
+  nome: Python 3 — Mundo 2
+  fornecedor: Curso em Vídeo
+  url: https://www.cursoemvideo.com/curso/python-3-mundo-2/
+  papel: curso
+  idioma: [pt]
+  nivel: iniciante
+  cert: nao
+  tipo: audit
+  categoria: programacao
+  tags: [python, appsec]
+  validado: 2026-07-12
+
+- id: harvard-cs50x
+  nome: "CS50x: Introduction to Computer Science"
+  fornecedor: Harvard University
+  url: https://cs50.harvard.edu/x/
+  papel: curso
+  idioma: [en]
+  nivel: intermediario
+  cert: varia
+  tipo: audit
+  categoria: programacao
+  tags: [ciencia-da-computacao, c, memoria]
+  validado: 2026-07-12
+  aviso: "Mesmo curso que o CC50, em inglês. Opcional mas transformador: ensina memória, ponteiros e algoritmos — a base que faz buffer overflow e deserialização fazerem sentido depois."
+
+- id: cc50-fundacao-estudar
+  nome: "CC50: Introdução à Ciência da Computação"
+  fornecedor: Fundação Estudar (CS50 em português)
+  url: https://materiais.napratica.org.br/cc50
+  papel: curso
+  idioma: [pt]
+  nivel: intermediario
+  cert: varia
+  tipo: audit
+  categoria: programacao
+  tags: [ciencia-da-computacao, c]
+  validado: 2026-07-12
+  aviso: "É o CS50x dublado/legendado em português. Escolha um dos dois, não os dois."
+
+# --------------------------------------------------------- desenvolvimento web
+- id: mdn-http-pt
+  nome: HTTP — guia completo
+  fornecedor: MDN / Mozilla
+  url: https://developer.mozilla.org/pt-BR/docs/Web/HTTP
+  papel: referencia
+  idioma: [pt]
+  cert: nao
+  tipo: gratuito
+  categoria: web
+  tags: [http, web, core]
+  validado: 2026-07-12
+  aviso: "Quase toda vulnerabilidade web é um mal-entendido sobre request, response, cookie, sessão ou origem. Se você entender HTTP de verdade, AppSec e pentest ficam três vezes mais fáceis."
+
+- id: mdn-learn-web
+  nome: Learn web development
+  fornecedor: MDN / Mozilla
+  url: https://developer.mozilla.org/en-US/docs/Learn_web_development
+  papel: referencia
+  idioma: [en]
+  cert: nao
+  tipo: gratuito
+  categoria: web
+  tags: [web, html, css, javascript]
+  validado: 2026-07-12
+
+- id: cursoemvideo-html-css
+  nome: HTML5 e CSS3 — Módulo 1
+  fornecedor: Curso em Vídeo
+  url: https://www.cursoemvideo.com/curso/html5-css3-modulo1/
+  papel: curso
+  idioma: [pt]
+  nivel: iniciante
+  cert: nao
+  tipo: audit
+  categoria: web
+  tags: [html, css]
+  validado: 2026-07-12
+
+- id: cursoemvideo-javascript
+  nome: JavaScript
+  fornecedor: Curso em Vídeo
+  url: https://www.cursoemvideo.com/curso/javascript/
+  papel: curso
+  idioma: [pt]
+  nivel: iniciante
+  cert: nao
+  tipo: audit
+  categoria: web
+  tags: [javascript]
+  validado: 2026-07-12
+
+- id: fcc-responsive-web
+  nome: Design Responsivo para a Web
+  fornecedor: freeCodeCamp
+  url: https://www.freecodecamp.org/portuguese/learn/responsive-web-design-v9
+  papel: curso
+  idioma: [pt]
+  nivel: iniciante
+  cert: sim
+  tipo: gratuito
+  categoria: web
+  tags: [html, css]
+  validado: 2026-07-12
+
+- id: bradesco-site-html-css-js
+  nome: Crie um site com HTML, CSS e JavaScript
+  fornecedor: Fundação Bradesco
+  url: https://www.ev.org.br/cursos/crie-um-site-simples-usando-html-css-e-javascript
+  papel: curso
+  idioma: [pt]
+  nivel: iniciante
+  cert: sim
+  tipo: gratuito
+  categoria: web
+  tags: [html, css, javascript]
+  validado: 2026-07-12
+
+- id: cursoemvideo-mysql
+  nome: MySQL
+  fornecedor: Curso em Vídeo
+  url: https://www.cursoemvideo.com/curso/mysql/
+  papel: curso
+  idioma: [pt]
+  nivel: iniciante
+  cert: nao
+  tipo: audit
+  categoria: web
+  tags: [sql, banco-de-dados]
+  validado: 2026-07-12
+  aviso: "Sem SQL, SQL Injection vira decoreba de payload. Com SQL, vira óbvio."
+
+- id: fcc-relational-database
+  nome: Banco de Dados Relacionais
+  fornecedor: freeCodeCamp
+  url: https://www.freecodecamp.org/portuguese/learn/relational-database
+  papel: curso
+  idioma: [pt]
+  nivel: iniciante
+  cert: sim
+  tipo: gratuito
+  categoria: web
+  tags: [sql, banco-de-dados, bash]
+  validado: 2026-07-12
+
+# ------------------------------------------------------------------------ git
+- id: cursoemvideo-git
+  nome: Git e GitHub
+  fornecedor: Curso em Vídeo
+  url: https://www.cursoemvideo.com/curso/curso-de-git-e-github/
+  papel: curso
+  idioma: [pt]
+  nivel: iniciante
+  cert: nao
+  tipo: audit
+  categoria: git
+  tags: [git, github]
+  validado: 2026-07-12
+
+- id: learn-git-branching
+  nome: Learn Git Branching
+  fornecedor: Peter Cottle (open source)
+  url: https://learngitbranching.js.org/
+  papel: lab
+  idioma: [pt, en, es]
+  nivel: iniciante
+  cert: nao
+  tipo: gratuito
+  categoria: git
+  tags: [git, pratica]
+  validado: 2026-07-12
+
+- id: github-skills
+  nome: GitHub Skills
+  fornecedor: GitHub
+  url: https://skills.github.com/
+  papel: plataforma
+  idioma: [en]
+  cert: nao
+  tipo: gratuito
+  categoria: git
+  tags: [git, github, actions]
+  validado: 2026-07-12
+
+# ------------------------------------------------------- introdução à segurança
+- id: cisco-intro-ciberseguranca
+  nome: Introdução à Cibersegurança
+  fornecedor: Cisco Networking Academy
+  url: https://www.netacad.com/pt/courses/introduction-to-cybersecurity?courseLang=pt-BR
+  papel: curso
+  idioma: [pt, es]
+  nivel: iniciante
+  cert: sim
+  tipo: gratuito
+  horas: 15
+  categoria: seguranca-intro
+  tags: [introducao, core, badge]
+  validado: 2026-07-12
+  aviso: "O padrão para começar em português. Emite badge. Escolha UM curso de introdução — este ou um dos outros da mesma seção."
+
+- id: tcm-practical-security-fundamentals
+  nome: Practical Security Fundamentals
+  fornecedor: TCM Security
+  url: https://tcm-sec.com/academy/practical-security-fundamentals/
+  papel: curso
+  idioma: [en]
+  nivel: iniciante
+  cert: sim
+  tipo: gratuito
+  categoria: seguranca-intro
+  tags: [introducao]
+  validado: 2026-07-12
+
+- id: bradesco-seguranca-ti
+  nome: Segurança em Tecnologia da Informação
+  fornecedor: Fundação Bradesco
+  url: https://www.ev.org.br/cursos/seguranca-em-tecnologia-da-informacao
+  papel: curso
+  idioma: [pt]
+  nivel: iniciante
+  cert: sim
+  tipo: gratuito
+  categoria: seguranca-intro
+  tags: [introducao]
+  validado: 2026-07-12
+
+- id: eucapacito-cybersecurity
+  nome: CyberSecurity
+  fornecedor: FIAP / EuCapacito
+  url: https://www.eucapacito.com.br/cursos/cybersecurity/
+  papel: curso
+  idioma: [pt]
+  nivel: iniciante
+  cert: sim
+  tipo: gratuito
+  categoria: seguranca-intro
+  tags: [introducao]
+  validado: 2026-07-12
+
+- id: enap-seguranca-para-todos
+  nome: Segurança da Informação para Todos
+  fornecedor: Escola Virtual Gov (ENAP)
+  url: https://www.escolavirtual.gov.br/curso/1256
+  papel: curso
+  idioma: [pt]
+  nivel: iniciante
+  cert: sim
+  tipo: gratuito
+  categoria: seguranca-intro
+  tags: [introducao, governo]
+  validado: 2026-07-12
+
+- id: enap-fundamentos-si
+  nome: Fundamentos de Segurança da Informação na Transformação Digital
+  fornecedor: Escola Virtual Gov (ENAP)
+  url: https://www.escolavirtual.gov.br/curso/916
+  papel: curso
+  idioma: [pt]
+  nivel: iniciante
+  cert: sim
+  tipo: gratuito
+  categoria: seguranca-intro
+  tags: [introducao, governo]
+  validado: 2026-07-12
+
+- id: fortinet-fcf
+  nome: Fortinet Certified Fundamentals (FCF) Cybersecurity
+  fornecedor: Fortinet
+  url: https://training.fortinet.com/local/staticpage/view.php?page=fcf_cybersecurity
+  papel: curso
+  idioma: [en]
+  nivel: iniciante
+  cert: sim
+  tipo: gratuito
+  categoria: seguranca-intro
+  tags: [introducao, certificacao]
+  validado: 2026-07-12
+
+- id: fortinet-fca
+  nome: Fortinet Certified Associate (FCA) Cybersecurity
+  fornecedor: Fortinet
+  url: https://training.fortinet.com/local/staticpage/view.php?page=fca_cybersecurity
+  papel: curso
+  idioma: [en]
+  nivel: intermediario
+  cert: sim
+  tipo: gratuito
+  categoria: seguranca-intro
+  tags: [certificacao]
+  validado: 2026-07-12
+
+- id: thm-cyber-security-101
+  nome: Cyber Security 101
+  fornecedor: TryHackMe
+  url: https://tryhackme.com/path/outline/introtocyber
+  papel: curso
+  idioma: [en]
+  nivel: iniciante
+  cert: varia
+  tipo: freemium
+  horas: 46
+  categoria: seguranca-intro
+  tags: [introducao, hands-on, core, redes, linux, windows]
+  validado: 2026-07-12
+  aviso: "14 módulos e 56 laboratórios no navegador. É o item de prática integrada do núcleo — use junto com um curso de introdução, não no lugar dele."
+
+- id: thm-pre-security
+  nome: Pre Security
+  fornecedor: TryHackMe
+  url: https://tryhackme.com/path/outline/presecurity
+  papel: curso
+  idioma: [en]
+  nivel: iniciante
+  cert: varia
+  tipo: freemium
+  categoria: seguranca-intro
+  tags: [introducao, redes, linux, windows]
+  validado: 2026-08-25
+  aviso: "Anterior ao Cyber Security 101. Se 'rede' e 'terminal' ainda são palavras vazias para você, comece por aqui."
+
+# ------------------------------------------------------ programação p/ segurança
+- id: cybrary-powershell-security
+  nome: PowerShell for Security Professionals
+  fornecedor: Cybrary
+  url: https://app.cybrary.it/browse/course/powershell-for-security-professionals
+  papel: curso
+  idioma: [en]
+  nivel: intermediario
+  cert: varia
+  tipo: freemium
+  categoria: programacao
+  tags: [powershell, windows]
+  validado: 2025-07-24
+  status: a_validar
+
+- id: cybrary-python-cybersecurity
+  nome: Python for Cybersecurity Professionals
+  fornecedor: Cybrary
+  url: https://app.cybrary.it/browse/course/python-for-cybersecurity-professionals
+  papel: curso
+  idioma: [en]
+  nivel: intermediario
+  cert: varia
+  tipo: freemium
+  categoria: programacao
+  tags: [python]
+  validado: 2025-07-24
+  status: a_validar
+
+# ------------------------------------------------------------- red team / pentest
+- id: portswigger-web-security-academy
+  nome: Web Security Academy
+  fornecedor: PortSwigger
+  url: https://portswigger.net/web-security
+  papel: curso
+  idioma: [en]
+  nivel: intermediario
+  cert: nao
+  tipo: gratuito
+  categoria: pentest
+  tags: [web, sqli, xss, ssrf, idor, core, appsec]
+  validado: 2026-07-12
+  aviso: "Material escrito + laboratórios na mesma plataforma. É simultaneamente o melhor curso e o melhor lab de segurança web gratuitos que existem."
+
+- id: portswigger-all-labs
+  nome: Web Security Academy — todos os laboratórios
+  fornecedor: PortSwigger
+  url: https://portswigger.net/web-security/all-labs
+  papel: lab
+  idioma: [en]
+  nivel: intermediario
+  cert: nao
+  tipo: gratuito
+  categoria: labs
+  tags: [web, pratica, appsec, pentest]
+  validado: 2026-07-12
+
+- id: solyd-intro-hacking-pentest
+  nome: Introdução ao Hacking e Pentest 2.0
+  fornecedor: Solyd Offensive Security
+  url: https://solyd.com.br/treinamentos/introducao-ao-hacking-e-pentest-2/
+  papel: curso
+  idioma: [pt]
+  nivel: iniciante
+  cert: sim
+  tipo: gratuito
+  categoria: pentest
+  tags: [pentest, introducao]
+  validado: 2026-07-12
+
+- id: desec-intro-pentest
+  nome: Introdução ao Pentest na Prática
+  fornecedor: Desec Security
+  url: https://desecsecurity.com/curso/introducao-pentest
+  papel: curso
+  idioma: [pt]
+  nivel: iniciante
+  cert: sim
+  tipo: gratuito
+  categoria: pentest
+  tags: [pentest, introducao]
+  validado: 2026-07-12
+
+- id: cybrary-offensive-security-operations
+  nome: Offensive Security Operations
+  fornecedor: Cybrary
+  url: https://app.cybrary.it/browse/course/offensive-security-operations
+  papel: curso
+  idioma: [en]
+  nivel: intermediario
+  cert: varia
+  tipo: freemium
+  categoria: pentest
+  tags: [ofensiva]
+  validado: 2025-07-24
+  status: a_validar
+
+# --------------------------------------------------------------- mobile (nicho)
+- id: mhl-android-free
+  nome: Free Android Application Security / Pentest
+  fornecedor: Mobile Hacking Lab
+  url: https://www.mobilehackinglab.com/course/free-android-application-security-course
+  papel: curso
+  idioma: [en]
+  nivel: intermediario
+  cert: varia
+  tipo: gratuito
+  categoria: mobile
+  tags: [android, mobile]
+  validado: 2026-07-12
+
+- id: mhl-ios-free
+  nome: Free iOS Application Security / Pentest
+  fornecedor: Mobile Hacking Lab
+  url: https://www.mobilehackinglab.com/course/free-ios-application-security-course
+  papel: curso
+  idioma: [en]
+  nivel: intermediario
+  cert: varia
+  tipo: gratuito
+  categoria: mobile
+  tags: [ios, mobile]
+  validado: 2026-07-12
+
+- id: mhl-android-frida
+  nome: Android Frida Labs
+  fornecedor: Mobile Hacking Lab
+  url: https://www.mobilehackinglab.com/course/android-frida-labs
+  papel: lab
+  idioma: [en]
+  nivel: avancado
+  cert: varia
+  tipo: gratuito
+  categoria: mobile
+  tags: [android, frida, mobile]
+  validado: 2026-07-12
+
+- id: mhl-offensive-android
+  nome: Offensive Android Programming
+  fornecedor: Mobile Hacking Lab
+  url: https://www.mobilehackinglab.com/course/offensive-android-programming
+  papel: curso
+  idioma: [en]
+  nivel: avancado
+  cert: varia
+  tipo: gratuito
+  categoria: mobile
+  tags: [android, mobile]
+  validado: 2026-07-12
+
+- id: mhl-offensive-ios
+  nome: Offensive iOS Programming
+  fornecedor: Mobile Hacking Lab
+  url: https://www.mobilehackinglab.com/course/offensive-ios-programming
+  papel: curso
+  idioma: [en]
+  nivel: avancado
+  cert: varia
+  tipo: gratuito
+  categoria: mobile
+  tags: [ios, mobile]
+  validado: 2026-07-12
+
+- id: hextree-android-map
+  nome: Mapa de cursos Android
+  fornecedor: Hextree.io
+  url: https://app.hextree.io/map/android
+  papel: plataforma
+  idioma: [en]
+  cert: varia
+  tipo: freemium
+  categoria: mobile
+  tags: [android, mobile]
+  validado: 2026-07-12
+
+# ------------------------------------------------------------------ bug bounty
+- id: hacker101
+  nome: Hacker101
+  fornecedor: HackerOne
+  url: https://www.hacker101.com/
+  papel: curso
+  idioma: [en]
+  nivel: iniciante
+  cert: nao
+  tipo: gratuito
+  categoria: bug-bounty
+  tags: [web, bug-bounty]
+  validado: 2026-07-12
+
+- id: hacker101-ctf
+  nome: Hacker101 CTF
+  fornecedor: HackerOne
+  url: https://ctf.hacker101.com/
+  papel: lab
+  idioma: [en]
+  nivel: intermediario
+  cert: nao
+  tipo: gratuito
+  categoria: labs
+  tags: [ctf, web, bug-bounty]
+  validado: 2026-07-12
+
+- id: google-bug-hunter-university
+  nome: Bug Hunter University
+  fornecedor: Google
+  url: https://bughunters.google.com/learn
+  papel: referencia
+  idioma: [en]
+  cert: nao
+  tipo: gratuito
+  categoria: bug-bounty
+  tags: [bug-bounty, relatorio]
+  validado: 2026-07-12
+  aviso: "Ensina a escrever um relatório que é aceito. É a habilidade que separa quem ganha dinheiro de quem só acha bug."
+
+- id: hackerone-programs
+  nome: HackerOne — programas públicos
+  fornecedor: HackerOne
+  url: https://hackerone.com/
+  papel: plataforma
+  idioma: [en]
+  cert: nao
+  tipo: gratuito
+  categoria: bug-bounty
+  tags: [bug-bounty]
+  validado: 2026-07-12
+
+- id: bugcrowd-programs
+  nome: Bugcrowd — programas públicos
+  fornecedor: Bugcrowd
+  url: https://www.bugcrowd.com/
+  papel: plataforma
+  idioma: [en]
+  cert: nao
+  tipo: gratuito
+  categoria: bug-bounty
+  tags: [bug-bounty]
+  validado: 2026-07-12
+
+# ------------------------------------------------------- reverse eng. & malware
+- id: ost2
+  nome: "OpenSecurityTraining2 — 7 trilhas (Windows Security, RE & Malware, System Security, Vulnerability Hunting, Secure Software Design, Firmware, Bluetooth)"
+  fornecedor: OpenSecurityTraining2
+  url: https://ost2.fyi/
+  papel: plataforma
+  idioma: [en]
+  cert: nao
+  tipo: gratuito
+  categoria: re-malware
+  tags: [reverse-engineering, malware, windows, internals]
+  validado: 2026-08-25
+  aviso: "Plataforma com 7 trilhas distintas e acesso aberto. Escolha a trilha certa lá dentro — não é um curso único."
+
+- id: malware-unicorn-re101
+  nome: Reverse Engineering 101
+  fornecedor: Malware Unicorn
+  url: https://malwareunicorn.org/workshops/re101.html
+  papel: curso
+  idioma: [en]
+  nivel: intermediario
+  cert: nao
+  tipo: gratuito
+  categoria: re-malware
+  tags: [reverse-engineering, assembly]
+  validado: 2026-07-12
+
+- id: malware-unicorn-re102
+  nome: Reverse Engineering 102
+  fornecedor: Malware Unicorn
+  url: https://malwareunicorn.org/workshops/re102.html
+  papel: curso
+  idioma: [en]
+  nivel: avancado
+  cert: nao
+  tipo: gratuito
+  categoria: re-malware
+  tags: [reverse-engineering, assembly]
+  validado: 2026-07-12
+
+- id: letsdefend-malware-analysis-fundamentals
+  nome: Malware Analysis Fundamentals
+  fornecedor: LetsDefend
+  url: https://app.letsdefend.io/training/lessons/malware-analysis-fundamentals
+  papel: curso
+  idioma: [en]
+  nivel: intermediario
+  cert: varia
+  tipo: freemium
+  categoria: re-malware
+  tags: [malware, triagem]
+  validado: 2026-08-25
+  aviso: "Triagem comportamental de malware — acessível bem antes de Assembly. Não confunda com engenharia reversa."
+
+# ------------------------------------------------------------- blue team / soc
+- id: centri-btja
+  nome: Blue Team Junior Analyst Pathway (BTJA)
+  fornecedor: Centri (ex-Security Blue Team)
+  url: https://www.centri.org/courses/blue-team-junior-analyst-pathway-bundle
+  papel: curso
+  idioma: [en]
+  nivel: iniciante
+  cert: sim
+  tipo: gratuito
+  horas: 30
+  categoria: blue-team
+  tags: [soc, blue-team, osint, forense, threat-hunting, core]
+  validado: 2026-08-25
+  aviso: "Seis cursos introdutórios (OSINT, Forense Digital, Dark Web, Threat Hunting, Gestão de Vulnerabilidades, Análise de Rede) com certificado BTJA. Security Blue Team passou a operar como Centri — o domínio antigo redireciona."
+
+- id: letsdefend-soc-fundamentals
+  nome: SOC Fundamentals
+  fornecedor: LetsDefend
+  url: https://app.letsdefend.io/training/lessons/soc-fundamentals
+  papel: curso
+  idioma: [en]
+  nivel: iniciante
+  cert: varia
+  tipo: freemium
+  categoria: blue-team
+  tags: [soc, blue-team]
+  validado: 2026-08-25
+
+- id: letsdefend-phishing-email-analysis
+  nome: Phishing Email Analysis
+  fornecedor: LetsDefend
+  url: https://app.letsdefend.io/training/lessons/phishing-email-analysis
+  papel: curso
+  idioma: [en]
+  nivel: iniciante
+  cert: varia
+  tipo: freemium
+  categoria: blue-team
+  tags: [phishing, email, soc]
+  validado: 2026-08-25
+  aviso: "Phishing é o alerta nº 1 da fila de qualquer SOC L1. Se você só fizer um curso de SOC, faça este."
+
+- id: letsdefend-network-fundamentals
+  nome: Network Fundamentals
+  fornecedor: LetsDefend
+  url: https://app.letsdefend.io/training/lessons/network-fundamentals
+  papel: curso
+  idioma: [en]
+  nivel: iniciante
+  cert: varia
+  tipo: freemium
+  categoria: blue-team
+  tags: [redes, soc]
+  validado: 2026-08-25
+
+- id: letsdefend-detecting-web-attacks
+  nome: Detecting Web Attacks
+  fornecedor: LetsDefend
+  url: https://app.letsdefend.io/training/lessons/web-attacks-101
+  papel: curso
+  idioma: [en]
+  nivel: intermediario
+  cert: varia
+  tipo: freemium
+  categoria: blue-team
+  tags: [web, deteccao, soc]
+  validado: 2026-08-25
+
+- id: letsdefend-platform
+  nome: LetsDefend — investigações e alertas (plano gratuito)
+  fornecedor: LetsDefend
+  url: https://letsdefend.io/
+  papel: plataforma
+  idioma: [en]
+  cert: varia
+  tipo: freemium
+  categoria: labs
+  tags: [soc, blue-team, pratica, investigacao]
+  validado: 2026-08-25
+  aviso: "O plano Basic dá acesso limitado a laboratórios práticos. É o lugar onde você para de fazer curso de SOC e começa a triar alerta."
+
+- id: paloalto-learn
+  nome: "Palo Alto Networks — Free Digital Learning (Fundamentals of Network Security, of SOC, of Cloud Security)"
+  fornecedor: Palo Alto Networks
+  url: https://learn.paloaltonetworks.com/
+  papel: plataforma
+  idioma: [en]
+  cert: sim
+  tipo: gratuito
+  categoria: blue-team
+  tags: [soc, redes, cloud, fundamentos]
+  validado: 2026-08-25
+  aviso: "Portal de módulos gratuitos com avaliação e certificado. Procure lá dentro por 'Fundamentals of' — cada um é um curso separado."
+
+- id: cybrary-defensive-security-operations
+  nome: Defensive Security Operations
+  fornecedor: Cybrary
+  url: https://app.cybrary.it/browse/course/defensive-security-operations
+  papel: curso
+  idioma: [en]
+  nivel: intermediario
+  cert: varia
+  tipo: freemium
+  categoria: blue-team
+  tags: [defesa, soc]
+  validado: 2025-07-24
+  status: a_validar
+
+- id: cybrary-defensive-security-cyber-risk
+  nome: Defensive Security and Cyber Risk
+  fornecedor: Cybrary
+  url: https://app.cybrary.it/browse/course/defensive-security-and-cyber-risk
+  papel: curso
+  idioma: [en]
+  nivel: intermediario
+  cert: varia
+  tipo: freemium
+  categoria: blue-team
+  tags: [defesa, risco]
+  validado: 2025-07-24
+  status: a_validar
+
+# ------------------------------------------------------------------ siem / soar
+- id: splunk-free-courses
+  nome: "Splunk — cursos gratuitos (Introduction to Enterprise Security, Introduction to Splunk SOAR, Introduction to Detection Engineering with Splunk, SOC Essentials: Investigating with Splunk, SOC Essentials: Introduction to Threat Hunting, Introduction to Splunk UBA)"
+  fornecedor: Splunk
+  url: https://www.splunk.com/en_us/training/free-courses/overview.html
+  papel: plataforma
+  idioma: [en]
+  cert: varia
+  tipo: gratuito
+  categoria: siem
+  tags: [siem, soar, splunk, deteccao, threat-hunting]
+  validado: 2026-08-25
+  aviso: "São vários cursos autoinstrucionais separados, todos gratuitos com cadastro. Para SOC, comece por 'SOC Essentials: Investigating with Splunk'."
+
+- id: sigma
+  nome: Sigma — formato aberto de regras de detecção
+  fornecedor: SigmaHQ
+  url: https://github.com/SigmaHQ/sigma
+  papel: referencia
+  idioma: [en]
+  cert: nao
+  tipo: gratuito
+  categoria: siem
+  tags: [deteccao, detection-engineering, siem, attack]
+  validado: 2026-08-25
+  aviso: "Mais de 3.000 regras da comunidade, conversíveis para Splunk, Elastic, QRadar e outros. É o vocabulário comum do detection engineering."
+
+# ------------------------------------------------------------ incident response
+- id: cybrary-digital-forensics-basics
+  nome: Digital Forensics Basics
+  fornecedor: Cybrary
+  url: https://app.cybrary.it/browse/course/digital-forensics-basics
+  papel: curso
+  idioma: [en]
+  nivel: iniciante
+  cert: varia
+  tipo: freemium
+  categoria: dfir
+  tags: [forense, dfir]
+  validado: 2025-07-24
+  status: a_validar
+
+- id: cyberdefenders
+  nome: CyberDefenders — Blue Team CTF Challenges e labs de DFIR
+  fornecedor: CyberDefenders
+  url: https://cyberdefenders.org/
+  papel: lab
+  idioma: [en]
+  nivel: intermediario
+  cert: nao
+  tipo: freemium
+  categoria: dfir
+  tags: [dfir, forense, threat-hunting, pratica, blue-team]
+  validado: 2026-08-25
+  aviso: "Investigações baseadas em incidentes e TTPs reais (disco, memória, rede). Cadastro gratuito dá acesso a desafios; as certificações CCD são pagas."
+
+- id: blueteamlabs-online
+  nome: Blue Team Labs Online
+  fornecedor: Centri
+  url: https://blueteamlabs.online/
+  papel: lab
+  idioma: [en]
+  nivel: intermediario
+  cert: nao
+  tipo: freemium
+  categoria: dfir
+  tags: [dfir, ir, forense, threat-hunting, blue-team, pratica]
+  validado: 2026-08-25
+  aviso: "Jogadores gratuitos têm acesso aos desafios de segurança para download (dumps de memória, e-mails de phishing, pcaps, logs)."
+
+# ------------------------------------------------------------- purple team (nicho)
+- id: attackiq-purple-teaming
+  nome: Foundations of Purple Teaming
+  fornecedor: AttackIQ Academy
+  url: https://www.academy.attackiq.com/courses/foundations-of-purple-teaming
+  papel: curso
+  idioma: [en]
+  nivel: intermediario
+  cert: sim
+  tipo: gratuito
+  categoria: purple-team
+  tags: [purple-team, attack]
+  validado: 2026-07-12
+
+- id: attackiq-bas
+  nome: Foundations of Breach & Attack Simulation
+  fornecedor: AttackIQ Academy
+  url: https://www.academy.attackiq.com/courses/foundations-of-breach-attack-simulation
+  papel: curso
+  idioma: [en]
+  nivel: intermediario
+  cert: sim
+  tipo: gratuito
+  categoria: purple-team
+  tags: [purple-team, bas]
+  validado: 2026-07-12
+
+- id: attackiq-operationalizing-attack
+  nome: Foundations of Operationalizing MITRE ATT&CK v13
+  fornecedor: AttackIQ Academy
+  url: https://www.academy.attackiq.com/courses/foundations-of-operationalizing-mitre-attck-v13
+  papel: curso
+  idioma: [en]
+  nivel: intermediario
+  cert: sim
+  tipo: gratuito
+  categoria: threat-intel
+  tags: [attack, purple-team, certificado]
+  validado: 2026-07-12
+
+# ------------------------------------------------------------- threat intelligence
+- id: mitre-attack
+  nome: MITRE ATT&CK
+  fornecedor: MITRE
+  url: https://attack.mitre.org/
+  papel: referencia
+  idioma: [en]
+  cert: nao
+  tipo: gratuito
+  categoria: threat-intel
+  tags: [attack, ttp, deteccao]
+  validado: 2026-07-12
+  aviso: "É uma base de conhecimento para consultar, não um curso para concluir. Para aprender a usá-la, veja o treinamento oficial abaixo."
+
+- id: mitre-attack-training-fundamentals
+  nome: ATT&CK Fundamentals
+  fornecedor: MITRE ATT&CK
+  url: https://attack.mitre.org/resources/learn-more-about-attack/training/attack-fundamentals/
+  papel: curso
+  idioma: [en]
+  nivel: iniciante
+  cert: nao
+  tipo: gratuito
+  categoria: threat-intel
+  tags: [attack, fundamentos]
+  validado: 2026-08-25
+
+- id: mitre-attack-training-cti
+  nome: ATT&CK Cyber Threat Intelligence
+  fornecedor: MITRE ATT&CK
+  url: https://attack.mitre.org/resources/learn-more-about-attack/training/cti/
+  papel: curso
+  idioma: [en]
+  nivel: intermediario
+  cert: nao
+  tipo: gratuito
+  categoria: threat-intel
+  tags: [attack, cti, threat-intel]
+  validado: 2026-08-25
+
+- id: mitre-attack-training-threat-hunting
+  nome: TTP-Based Threat Hunting and Detection Engineering
+  fornecedor: MITRE ATT&CK
+  url: https://attack.mitre.org/resources/learn-more-about-attack/training/threat-hunting/
+  papel: curso
+  idioma: [en]
+  nivel: intermediario
+  cert: nao
+  tipo: gratuito
+  categoria: threat-intel
+  tags: [attack, threat-hunting, deteccao]
+  validado: 2026-08-25
+
+- id: mitre-attack-training-soc-assessments
+  nome: ATT&CK Based SOC Assessments
+  fornecedor: MITRE ATT&CK
+  url: https://attack.mitre.org/resources/learn-more-about-attack/training/soc-assessments/
+  papel: curso
+  idioma: [en]
+  nivel: intermediario
+  cert: nao
+  tipo: gratuito
+  categoria: threat-intel
+  tags: [attack, soc]
+  validado: 2026-08-25
+
+- id: mitre-attack-training-adversary-emulation
+  nome: ATT&CK Adversary Emulation
+  fornecedor: MITRE ATT&CK
+  url: https://attack.mitre.org/resources/learn-more-about-attack/training/adversary-emulation/
+  papel: curso
+  idioma: [en]
+  nivel: avancado
+  cert: nao
+  tipo: gratuito
+  categoria: purple-team
+  tags: [attack, emulacao, purple-team, red-team]
+  validado: 2026-08-25
+
+
+- id: arcx-cti-101
+  nome: Cyber Threat Intelligence 101
+  fornecedor: arcX
+  url: https://arcx.io/courses/cyber-threat-intelligence-101
+  papel: curso
+  idioma: [en]
+  nivel: iniciante
+  cert: sim
+  tipo: gratuito
+  horas: 4
+  categoria: threat-intel
+  tags: [cti, threat-intel, core]
+  validado: 2026-08-25
+  aviso: "Gratuito e com certificação FTIA ao passar no exame final. Cobre ciclo de inteligência, atores, vetores e ética — com casos reais (APT1, SolarWinds, Stuxnet)."
+
+# ------------------------------------------------------------------------ osint
+- id: osint-framework
+  nome: OSINT Framework
+  fornecedor: OSINT Framework
+  url: https://osintframework.com/
+  papel: referencia
+  idioma: [en]
+  cert: nao
+  tipo: gratuito
+  categoria: osint
+  tags: [osint, ferramentas]
+  validado: 2026-07-12
+  aviso: "É um índice de ferramentas, não um curso. Para aprender OSINT com estrutura, o BTJA tem um módulo introdutório."
+
+- id: centri-intro-osint
+  nome: Introduction to OSINT
+  fornecedor: Centri
+  url: https://www.centri.org/courses/introduction-to-osint
+  papel: curso
+  idioma: [en]
+  nivel: iniciante
+  cert: sim
+  tipo: gratuito
+  categoria: osint
+  tags: [osint, cti]
+  validado: 2026-08-25
+
+# ---------------------------------------------------------------------- appsec
+- id: owasp-top10
+  nome: OWASP Top 10
+  fornecedor: OWASP
+  url: https://owasp.org/www-project-top-ten/
+  papel: referencia
+  idioma: [en, pt, es]
+  cert: nao
+  tipo: gratuito
+  categoria: appsec
+  tags: [owasp, web, appsec, core]
+  validado: 2026-07-12
+  aviso: "Página do projeto — leva à edição vigente (2025). É referência de consulta, não curso: use junto com os laboratórios da PortSwigger."
+
+- id: owasp-cheatsheets
+  nome: OWASP Cheat Sheet Series
+  fornecedor: OWASP
+  url: https://cheatsheetseries.owasp.org/
+  papel: referencia
+  idioma: [en]
+  cert: nao
+  tipo: gratuito
+  categoria: appsec
+  tags: [owasp, appsec, secure-coding]
+  validado: 2026-07-12
+  aviso: "Você não lê de ponta a ponta. Abre a folha do assunto quando precisa implementar ou revisar aquilo."
+
+- id: owasp-asvs
+  nome: OWASP ASVS — Application Security Verification Standard
+  fornecedor: OWASP
+  url: https://owasp.org/www-project-application-security-verification-standard/
+  papel: referencia
+  idioma: [en]
+  cert: nao
+  tipo: gratuito
+  categoria: appsec
+  tags: [owasp, asvs, requisitos, appsec]
+  validado: 2026-07-12
+  aviso: "É uma checklist de centenas de requisitos, não um curso avançado. Use como régua de revisão — nunca leia inteiro."
+
+- id: owasp-samm
+  nome: OWASP SAMM Fundamentals
+  fornecedor: OWASP
+  url: https://owaspsamm.thinkific.com/courses/samm
+  papel: curso
+  idioma: [en]
+  nivel: intermediario
+  cert: sim
+  tipo: gratuito
+  categoria: devsecops
+  tags: [samm, maturidade, programa]
+  validado: 2026-07-12
+  aviso: "É sobre maturidade de programa de segurança. Só faz sentido para quem já trabalha na área — inútil para iniciante."
+
+- id: openssf-lfd121
+  nome: Developing Secure Software (LFD121)
+  fornecedor: OpenSSF / Linux Foundation
+  url: https://training.linuxfoundation.org/training/developing-secure-software-lfd121/
+  papel: curso
+  idioma: [en]
+  nivel: intermediario
+  cert: sim
+  tipo: gratuito
+  horas: 18
+  categoria: appsec
+  tags: [secure-coding, sdlc, supply-chain, core, appsec]
+  validado: 2026-08-25
+  aviso: "US$ 0, 16–20 h de material, 90 dias de acesso e digital badge ao concluir. Independente de linguagem."
+
+- id: semgrep-secure-coding
+  nome: Secure Coding
+  fornecedor: Semgrep Academy
+  url: https://academy.semgrep.dev/courses/secure-coding
+  papel: curso
+  idioma: [en]
+  nivel: iniciante
+  cert: sim
+  tipo: gratuito
+  categoria: appsec
+  tags: [secure-coding, appsec]
+  validado: 2026-08-25
+
+- id: semgrep-security-headers
+  nome: Security Headers
+  fornecedor: Semgrep Academy
+  url: https://academy.semgrep.dev/courses/security-headers
+  papel: curso
+  idioma: [en]
+  nivel: iniciante
+  cert: sim
+  tipo: gratuito
+  categoria: appsec
+  tags: [http, headers, appsec]
+  validado: 2026-08-25
+
+- id: semgrep-api-security-mini
+  nome: API Security Mini Course
+  fornecedor: Semgrep Academy
+  url: https://academy.semgrep.dev/courses/api-security-mini-course
+  papel: curso
+  idioma: [en]
+  nivel: intermediario
+  cert: sim
+  tipo: gratuito
+  categoria: api-security
+  tags: [api, appsec]
+  validado: 2026-08-25
+
+- id: semgrep-secure-guardrails
+  nome: Secure Guardrails
+  fornecedor: Semgrep Academy
+  url: https://academy.semgrep.dev/courses/secure-guardrails
+  papel: curso
+  idioma: [en]
+  nivel: intermediario
+  cert: sim
+  tipo: gratuito
+  categoria: devsecops
+  tags: [devsecops, sast]
+  validado: 2026-08-25
+
+- id: semgrep-custom-rules
+  nome: Semgrep Custom Rules Level 1
+  fornecedor: Semgrep Academy
+  url: https://academy.semgrep.dev/courses/custom-rules
+  papel: curso
+  idioma: [en]
+  nivel: intermediario
+  cert: sim
+  tipo: gratuito
+  categoria: devsecops
+  tags: [sast, semgrep, regras]
+  validado: 2026-08-25
+
+- id: semgrep-ir-for-devs
+  nome: Incident Response for Software Developers
+  fornecedor: Semgrep Academy
+  url: https://academy.semgrep.dev/courses/Incident-response-for-devs
+  papel: curso
+  idioma: [en]
+  nivel: intermediario
+  cert: sim
+  tipo: gratuito
+  categoria: devsecops
+  tags: [ir, devsecops]
+  validado: 2026-08-25
+
+- id: github-secure-code-game
+  nome: Secure Code Game
+  fornecedor: GitHub
+  url: https://github.com/skills/secure-code-game
+  papel: lab
+  idioma: [en]
+  nivel: intermediario
+  cert: nao
+  tipo: gratuito
+  categoria: appsec
+  tags: [secure-coding, code-review, llm, agentic-ai, pratica]
+  validado: 2026-07-12
+  aviso: "Inclui temporadas de LLM Security e Agentic AI. Code review seguro direto no navegador."
+
+- id: cybrary-cybersecurity-architecture
+  nome: Fundamentals of Cybersecurity Architecture
+  fornecedor: Cybrary
+  url: https://app.cybrary.it/browse/course/fundamentals-of-cybersecurity-architecture
+  papel: curso
+  idioma: [en]
+  nivel: intermediario
+  cert: varia
+  tipo: freemium
+  categoria: devsecops
+  tags: [arquitetura]
+  validado: 2025-07-24
+  status: a_validar
+
+- id: cybrary-devsecops
+  nome: DevSecOps
+  fornecedor: Cybrary
+  url: https://app.cybrary.it/browse/course/devsecops
+  papel: curso
+  idioma: [en]
+  nivel: intermediario
+  cert: varia
+  tipo: freemium
+  categoria: devsecops
+  tags: [devsecops]
+  validado: 2025-07-24
+  status: a_validar
+
+# ----------------------------------------------------------------- api security
+- id: apisec-fundamentals
+  nome: API Security Fundamentals
+  fornecedor: APIsec University
+  url: https://www.apisecuniversity.com/courses/api-security-fundamentals
+  papel: curso
+  idioma: [en]
+  nivel: iniciante
+  cert: sim
+  tipo: gratuito
+  categoria: api-security
+  tags: [api, appsec]
+  validado: 2026-07-12
+
+- id: apisec-owasp-api-top10
+  nome: OWASP API Security Top 10 and Beyond!
+  fornecedor: APIsec University
+  url: https://www.apisecuniversity.com/courses/owasp-api-security-top-10-and-beyond
+  papel: curso
+  idioma: [en]
+  nivel: intermediario
+  cert: sim
+  tipo: gratuito
+  categoria: api-security
+  tags: [api, owasp]
+  validado: 2026-07-12
+
+- id: apisec-authentication
+  nome: API Authentication Best Practices
+  fornecedor: APIsec University
+  url: https://www.apisecuniversity.com/courses/api-authentication
+  papel: curso
+  idioma: [en]
+  nivel: intermediario
+  cert: sim
+  tipo: gratuito
+  categoria: api-security
+  tags: [api, oauth, autenticacao, iam]
+  validado: 2026-07-12
+
+- id: apisec-securing-api-servers
+  nome: Securing API Servers
+  fornecedor: APIsec University
+  url: https://www.apisecuniversity.com/courses/securing-api-servers
+  papel: curso
+  idioma: [en]
+  nivel: intermediario
+  cert: sim
+  tipo: gratuito
+  categoria: api-security
+  tags: [api]
+  validado: 2026-07-12
+
+- id: apisec-devsecops
+  nome: API Security in the World of DevSecOps
+  fornecedor: APIsec University
+  url: https://www.apisecuniversity.com/courses/api-security-devsecops
+  papel: curso
+  idioma: [en]
+  nivel: intermediario
+  cert: sim
+  tipo: gratuito
+  categoria: api-security
+  tags: [api, devsecops]
+  validado: 2026-07-12
+
+- id: apisec-start-left
+  nome: "Start Left: API SecDevOps"
+  fornecedor: APIsec University
+  url: https://www.apisecuniversity.com/courses/start-left-api-secdevops
+  papel: curso
+  idioma: [en]
+  nivel: intermediario
+  cert: sim
+  tipo: gratuito
+  categoria: api-security
+  tags: [api, devsecops]
+  validado: 2026-07-12
+
+- id: apisec-pentesting
+  nome: API Penetration Testing
+  fornecedor: APIsec University
+  url: https://www.apisecuniversity.com/courses/api-penetration-testing
+  papel: curso
+  idioma: [en]
+  nivel: intermediario
+  cert: sim
+  tipo: gratuito
+  categoria: pentest
+  tags: [api, pentest]
+  validado: 2026-07-12
+
+- id: apisec-pci
+  nome: API Security for PCI Compliance
+  fornecedor: APIsec University
+  url: https://www.apisecuniversity.com/courses/api-security-for-pci-compliance
+  papel: curso
+  idioma: [en]
+  nivel: intermediario
+  cert: sim
+  tipo: gratuito
+  categoria: api-security
+  tags: [api, pci, compliance]
+  validado: 2026-07-12
+  aviso: "Apesar da palavra 'compliance', o conteúdo é técnico de API — não é um curso de GRC."
+
+# ---------------------------------------------------------------- cloud security
+- id: eucapacito-cloud-fundamentals
+  nome: Cloud Fundamentals, Administration and Solution Architect
+  fornecedor: FIAP / EuCapacito
+  url: https://www.eucapacito.com.br/cursos/cloud-fundamentals/
+  papel: curso
+  idioma: [pt]
+  nivel: iniciante
+  cert: sim
+  tipo: gratuito
+  categoria: cloud
+  tags: [cloud, fundamentos]
+  validado: 2026-07-12
+
+- id: mslearn-sc900-path
+  nome: "Introdução a conceitos de segurança, conformidade e identidade (trilha SC-900)"
+  fornecedor: Microsoft Learn
+  url: https://learn.microsoft.com/en-us/training/paths/describe-concepts-of-security-compliance-identity/
+  papel: curso
+  idioma: [en, pt]
+  nivel: iniciante
+  cert: nao
+  tipo: gratuito
+  categoria: cloud
+  tags: [azure, iam, zero-trust, sc-900]
+  validado: 2026-08-25
+  aviso: "O treinamento é gratuito; o exame SC-900 é pago. Esta é a 1ª de 4 trilhas da série."
+
+- id: mslearn-sc900-cert
+  nome: Security, Compliance, and Identity Fundamentals (SC-900) — certificação
+  fornecedor: Microsoft
+  url: https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/
+  papel: referencia
+  idioma: [en]
+  cert: sim
+  tipo: freemium
+  categoria: certificacoes
+  tags: [azure, iam, certificacao]
+  validado: 2026-08-25
+  aviso: "Treinamento e simulado gratuitos; o exame é pago. Não é uma certificação gratuita."
+
+- id: aws-skill-builder
+  nome: AWS Skill Builder
+  fornecedor: AWS
+  url: https://skillbuilder.aws/
+  papel: plataforma
+  idioma: [en, pt]
+  cert: varia
+  tipo: freemium
+  categoria: cloud
+  tags: [aws, cloud]
+  validado: 2026-07-12
+  aviso: "Escolha UM provedor de nuvem para aprender a fundo. Aprender AWS, Azure e GCP ao mesmo tempo é a forma mais rápida de não aprender nenhum."
+
+- id: google-skills
+  nome: Google Skills (ex-Google Cloud Skills Boost)
+  fornecedor: Google Cloud
+  url: https://www.skills.google/
+  papel: plataforma
+  idioma: [en, pt]
+  cert: varia
+  tipo: freemium
+  categoria: cloud
+  tags: [gcp, cloud]
+  validado: 2026-08-25
+  aviso: "cloudskillsboost.google agora redireciona para skills.google."
+
+- id: mslearn-azure-security
+  nome: Microsoft Learn — trilhas de segurança em Azure
+  fornecedor: Microsoft Learn
+  url: https://learn.microsoft.com/en-us/training/browse/?products=azure&subjects=security&resource_type=learning%20path
+  papel: plataforma
+  idioma: [en, pt]
+  cert: nao
+  tipo: gratuito
+  categoria: cloud
+  tags: [azure, cloud]
+  validado: 2026-07-12
+
+# ----------------------------------------------------------- containers / k8s
+- id: lf-lfs158
+  nome: Introduction to Kubernetes (LFS158)
+  fornecedor: Linux Foundation
+  url: https://training.linuxfoundation.org/training/introduction-to-kubernetes/
+  papel: curso
+  idioma: [en]
+  nivel: iniciante
+  cert: nao
+  tipo: gratuito
+  categoria: containers
+  tags: [kubernetes, containers]
+  validado: 2026-07-12
+
+- id: owasp-k8s-top10
+  nome: OWASP Kubernetes Top 10
+  fornecedor: OWASP
+  url: https://owasp.org/www-project-kubernetes-top-ten/
+  papel: referencia
+  idioma: [en]
+  cert: nao
+  tipo: gratuito
+  categoria: containers
+  tags: [kubernetes, owasp]
+  validado: 2026-07-12
+
+- id: kubernetes-goat
+  nome: Kubernetes Goat
+  fornecedor: Madhu Akula
+  url: https://madhuakula.com/kubernetes-goat/
+  papel: lab
+  idioma: [en]
+  nivel: intermediario
+  cert: nao
+  tipo: gratuito
+  categoria: containers
+  tags: [kubernetes, containers, pratica, lab]
+  validado: 2026-08-25
+  aviso: "Ambiente Kubernetes deliberadamente vulnerável, aberto. Serve para ataque e para defesa — rode isolado."
+
+# ---------------------------------------------------------------- ai security
+- id: owasp-llm-top10
+  nome: OWASP Top 10 for LLM Applications
+  fornecedor: OWASP GenAI
+  url: https://genai.owasp.org/llm-top-10/
+  papel: referencia
+  idioma: [en]
+  cert: nao
+  tipo: gratuito
+  categoria: ai-security
+  tags: [llm, ia, prompt-injection]
+  validado: 2026-07-12
+
+- id: tcm-ai-100
+  nome: "AI 100: Fundamentals"
+  fornecedor: TCM Security
+  url: https://tcm-sec.com/academy/ai-100-fundamentals/
+  papel: curso
+  idioma: [en]
+  nivel: iniciante
+  cert: sim
+  tipo: gratuito
+  categoria: ai-security
+  tags: [ia, llm]
+  validado: 2026-07-12
+
+- id: apisec-building-security-into-ai
+  nome: Building Security into AI
+  fornecedor: APIsec University
+  url: https://www.apisecuniversity.com/courses/building-security-into-ai
+  papel: curso
+  idioma: [en]
+  nivel: intermediario
+  cert: sim
+  tipo: gratuito
+  categoria: ai-security
+  tags: [ia, llm]
+  validado: 2026-07-12
+
+- id: apisec-securing-llm-apis
+  nome: Securing LLM & NLP APIs
+  fornecedor: APIsec University
+  url: https://www.apisecuniversity.com/courses/securing-llm-nlp-apis
+  papel: curso
+  idioma: [en]
+  nivel: intermediario
+  cert: sim
+  tipo: gratuito
+  categoria: ai-security
+  tags: [llm, api, rag]
+  validado: 2026-07-12
+
+- id: apisec-mcp-security
+  nome: MCP Security Fundamentals
+  fornecedor: APIsec University
+  url: https://www.apisecuniversity.com/courses/mcp-security-fundamentals
+  papel: curso
+  idioma: [en]
+  nivel: intermediario
+  cert: sim
+  tipo: gratuito
+  categoria: ai-security
+  tags: [mcp, llm, agentes]
+  validado: 2026-07-12
+
+# ------------------------------------------------------------------------- iam
+- id: oauth-simplified
+  nome: OAuth 2.0 Simplified
+  fornecedor: Aaron Parecki / Okta
+  url: https://www.oauth.com/
+  papel: referencia
+  idioma: [en]
+  cert: nao
+  tipo: gratuito
+  categoria: iam
+  tags: [oauth, oidc, identidade, core-iam]
+  validado: 2026-07-12
+  aviso: "É um livro online, completo e gratuito. A referência de OAuth 2.0 para quem precisa desenhar ou revisar um fluxo."
+
+# ------------------------------------------------------------------ criptografia
+- id: crypto101
+  nome: Crypto 101
+  fornecedor: Crypto 101 (Laurens Van Houtven)
+  url: https://www.crypto101.io/
+  papel: referencia
+  idioma: [en]
+  cert: nao
+  tipo: gratuito
+  categoria: cripto
+  tags: [criptografia, livro]
+  validado: 2026-07-12
+  aviso: "Livro introdutório gratuito. Leia os capítulos do que você precisa aplicar, não o livro inteiro."
+
+- id: cryptohack
+  nome: CryptoHack
+  fornecedor: CryptoHack
+  url: https://cryptohack.org/
+  papel: lab
+  idioma: [en]
+  nivel: intermediario
+  cert: nao
+  tipo: gratuito
+  categoria: cripto
+  tags: [criptografia, ctf, pratica]
+  validado: 2026-07-12
+
+- id: cryptopals
+  nome: Cryptopals Crypto Challenges
+  fornecedor: Cryptopals
+  url: https://cryptopals.com/
+  papel: lab
+  idioma: [en]
+  nivel: avancado
+  cert: nao
+  tipo: gratuito
+  categoria: cripto
+  tags: [criptografia, pratica, programacao]
+  validado: 2026-08-25
+  aviso: "Oito conjuntos de desafios sobre ataques reais a criptografia. Exige saber programar; não exige saber criptografia."
+
+# ------------------------------------------------------------------------- grc
+- id: enap-cis-controls-intro
+  nome: Introdução ao CIS Controls
+  fornecedor: Escola Virtual Gov (ENAP)
+  url: https://www.escolavirtual.gov.br/curso/1153
+  papel: curso
+  idioma: [pt]
+  nivel: iniciante
+  cert: sim
+  tipo: gratuito
+  categoria: grc
+  tags: [cis, controles, core-grc]
+  validado: 2026-07-12
+
+- id: enap-cis-controls-1-6
+  nome: CIS Controls 1 a 6
+  fornecedor: Escola Virtual Gov (ENAP)
+  url: https://www.escolavirtual.gov.br/curso/1073
+  papel: curso
+  idioma: [pt]
+  nivel: intermediario
+  cert: sim
+  tipo: gratuito
+  categoria: grc
+  tags: [cis, controles]
+  validado: 2026-07-12
+
+- id: enap-cis-controls-7-12
+  nome: CIS Controls 7 a 12
+  fornecedor: Escola Virtual Gov (ENAP)
+  url: https://www.escolavirtual.gov.br/curso/1132
+  papel: curso
+  idioma: [pt]
+  nivel: intermediario
+  cert: sim
+  tipo: gratuito
+  categoria: grc
+  tags: [cis, controles]
+  validado: 2026-07-12
+
+- id: enap-cis-controls-13-18
+  nome: CIS Controls 13 a 18
+  fornecedor: Escola Virtual Gov (ENAP)
+  url: https://www.escolavirtual.gov.br/curso/1154
+  papel: curso
+  idioma: [pt]
+  nivel: intermediario
+  cert: sim
+  tipo: gratuito
+  categoria: grc
+  tags: [cis, controles]
+  validado: 2026-07-12
+
+- id: enap-lgpd-fundamentos
+  nome: Fundamentos da Lei Geral de Proteção de Dados (LGPD)
+  fornecedor: Escola Virtual Gov (ENAP)
+  url: https://www.escolavirtual.gov.br/curso/603
+  papel: curso
+  idioma: [pt]
+  nivel: iniciante
+  cert: sim
+  tipo: gratuito
+  categoria: grc
+  tags: [lgpd, privacidade, core-grc]
+  validado: 2026-07-12
+
+- id: enap-lgpd-encarregado
+  nome: Atuação do Encarregado na LGPD
+  fornecedor: Escola Virtual Gov (ENAP)
+  url: https://www.escolavirtual.gov.br/curso/1041
+  papel: curso
+  idioma: [pt]
+  nivel: intermediario
+  cert: sim
+  tipo: gratuito
+  categoria: grc
+  tags: [lgpd, dpo, privacidade]
+  validado: 2026-07-12
+
+- id: enap-lgpd-implementar
+  nome: Como implementar a LGPD
+  fornecedor: Escola Virtual Gov (ENAP)
+  url: https://www.escolavirtual.gov.br/curso/529
+  papel: curso
+  idioma: [pt]
+  nivel: intermediario
+  cert: sim
+  tipo: gratuito
+  categoria: grc
+  tags: [lgpd, privacidade]
+  validado: 2026-07-12
+
+- id: nist-csf-2
+  nome: NIST Cybersecurity Framework 2.0
+  fornecedor: NIST
+  url: https://www.nist.gov/cyberframework
+  papel: referencia
+  idioma: [en, pt]
+  cert: nao
+  tipo: gratuito
+  categoria: grc
+  tags: [nist, csf, framework, risco, core-grc]
+  validado: 2026-08-25
+  aviso: "Documento, Quick Start Guides, perfis, mapeamentos e traduções — tudo gratuito. Um dos dois frameworks mais pedidos em vaga de GRC."
+
+- id: cybrary-governance-basics
+  nome: Governance Basics
+  fornecedor: Cybrary
+  url: https://app.cybrary.it/browse/course/governance-basics
+  papel: curso
+  idioma: [en]
+  nivel: iniciante
+  cert: varia
+  tipo: freemium
+  categoria: grc
+  tags: [governanca]
+  validado: 2025-07-24
+  status: a_validar
+
+- id: cybrary-compliance-basics
+  nome: Compliance Basics
+  fornecedor: Cybrary
+  url: https://app.cybrary.it/browse/course/compliance-basics
+  papel: curso
+  idioma: [en]
+  nivel: iniciante
+  cert: varia
+  tipo: freemium
+  categoria: grc
+  tags: [compliance]
+  validado: 2025-07-24
+  status: a_validar
+
+# ----------------------------------------------------------------------- ot/ics
+- id: inl-ics300
+  nome: Industrial Control System Cybersecurity (ICS300)
+  fornecedor: Idaho National Laboratory (INL)
+  url: https://ics-training.inl.gov/learn/courses/352/industrial-control-system-cybersecurity-ics300-training
+  papel: curso
+  idioma: [en]
+  nivel: avancado
+  cert: sim
+  tipo: gratuito
+  categoria: ot-ics
+  tags: [ics, ot, industrial]
+  validado: 2026-07-12
+  aviso: "Nicho industrial e avançado, com registro restrito. NÃO é etapa de uma trilha de SOC — só faça se você já trabalha com automação industrial."
+
+# ------------------------------------------------------------------------ labs
+- id: owasp-juice-shop
+  nome: OWASP Juice Shop
+  fornecedor: OWASP
+  url: https://owasp.org/www-project-juice-shop/
+  papel: lab
+  idioma: [en, pt]
+  nivel: intermediario
+  cert: nao
+  tipo: gratuito
+  categoria: labs
+  tags: [web, appsec, pratica, owasp]
+  validado: 2026-07-12
+
+- id: owasp-webgoat
+  nome: OWASP WebGoat
+  fornecedor: OWASP
+  url: https://owasp.org/www-project-webgoat/
+  papel: lab
+  idioma: [en]
+  nivel: intermediario
+  cert: nao
+  tipo: gratuito
+  categoria: labs
+  tags: [web, appsec, pratica, owasp]
+  validado: 2026-07-12
+
+- id: picoctf
+  nome: picoCTF
+  fornecedor: Carnegie Mellon University (CyLab)
+  url: https://picoctf.org/
+  papel: lab
+  idioma: [en]
+  nivel: iniciante
+  cert: nao
+  tipo: gratuito
+  categoria: labs
+  tags: [ctf, pratica, iniciante]
+  validado: 2026-08-25
+  aviso: "Plataforma gratuita da Carnegie Mellon. A melhor rampa de entrada em CTF que existe."
+
+- id: tryhackme
+  nome: TryHackMe — salas gratuitas
+  fornecedor: TryHackMe
+  url: https://tryhackme.com/hacktivities
+  papel: plataforma
+  idioma: [en]
+  cert: varia
+  tipo: freemium
+  categoria: labs
+  tags: [pratica, ctf, ofensiva, defensiva]
+  validado: 2026-08-25
+
+- id: htb-academy
+  nome: Hack The Box Academy
+  fornecedor: Hack The Box
+  url: https://academy.hackthebox.com/
+  papel: plataforma
+  idioma: [en]
+  cert: varia
+  tipo: freemium
+  categoria: labs
+  tags: [pratica, pentest]
+  validado: 2026-07-12
+
+- id: hackthebox
+  nome: Hack The Box — máquinas
+  fornecedor: Hack The Box
+  url: https://www.hackthebox.com/
+  papel: plataforma
+  idioma: [en]
+  cert: varia
+  tipo: freemium
+  categoria: labs
+  tags: [pratica, pentest, ctf]
+  validado: 2026-07-12
+
+# ------------------------------------------------------------------ ferramentas
+- id: tool-semgrep
+  nome: Semgrep — SAST
+  fornecedor: Semgrep
+  url: https://semgrep.dev/
+  papel: referencia
+  idioma: [en]
+  cert: nao
+  tipo: freemium
+  categoria: ferramentas
+  tags: [sast, devsecops, ferramenta]
+  validado: 2026-07-12
+
+- id: tool-codeql
+  nome: CodeQL — análise de código como consulta
+  fornecedor: GitHub
+  url: https://codeql.github.com/docs/
+  papel: referencia
+  idioma: [en]
+  cert: nao
+  tipo: gratuito
+  categoria: ferramentas
+  tags: [sast, devsecops, ferramenta]
+  validado: 2026-07-12
+
+- id: tool-trivy
+  nome: Trivy — SCA, imagens e IaC
+  fornecedor: Aqua Security
+  url: https://trivy.dev/docs
+  papel: referencia
+  idioma: [en]
+  cert: nao
+  tipo: gratuito
+  categoria: ferramentas
+  tags: [sca, containers, iac, ferramenta]
+  validado: 2026-07-12
+
+- id: tool-dependency-check
+  nome: OWASP Dependency-Check
+  fornecedor: OWASP
+  url: https://owasp.org/www-project-dependency-check/
+  papel: referencia
+  idioma: [en]
+  cert: nao
+  tipo: gratuito
+  categoria: ferramentas
+  tags: [sca, ferramenta]
+  validado: 2026-07-12
+
+- id: tool-zap
+  nome: OWASP ZAP — DAST
+  fornecedor: OWASP
+  url: https://www.zaproxy.org/
+  papel: referencia
+  idioma: [en]
+  cert: nao
+  tipo: gratuito
+  categoria: ferramentas
+  tags: [dast, ferramenta]
+  validado: 2026-07-12
+
+- id: tool-threat-dragon
+  nome: OWASP Threat Dragon — threat modeling
+  fornecedor: OWASP
+  url: https://owasp.org/www-project-threat-dragon/
+  papel: referencia
+  idioma: [en]
+  cert: nao
+  tipo: gratuito
+  categoria: ferramentas
+  tags: [threat-modeling, ferramenta]
+  validado: 2026-07-12
+
+# --------------------------------------------------------------------- espanhol
+- id: cisco-intro-ciberseguridad-es
+  nome: Introducción a la Ciberseguridad
+  fornecedor: Cisco Networking Academy
+  url: https://www.netacad.com/es/courses/introduction-to-cybersecurity?courseLang=es-XL
+  papel: curso
+  idioma: [es]
+  nivel: iniciante
+  cert: sim
+  tipo: gratuito
+  categoria: seguranca-intro
+  tags: [introducao, espanhol]
+  validado: 2026-07-12
+  aviso: "Mesmo curso da versão em português, em espanhol."
+
+- id: cisco-redes-basicos-es
+  nome: "Redes: conceptos básicos"
+  fornecedor: Cisco Networking Academy
+  url: https://www.netacad.com/es/courses/networking-basics?courseLang=es-XL
+  papel: curso
+  idioma: [es]
+  nivel: iniciante
+  cert: sim
+  tipo: gratuito
+  categoria: redes
+  tags: [redes, espanhol]
+  validado: 2026-07-12
+  aviso: "Mesmo curso da versão em português, em espanhol."
+
+- id: incibe-aprende
+  nome: "#AprendeCiberseguridad"
+  fornecedor: INCIBE (España)
+  url: https://www.incibe.es/aprendeciberseguridad
+  papel: plataforma
+  idioma: [es]
+  cert: varia
+  tipo: gratuito
+  categoria: seguranca-intro
+  tags: [espanhol, introducao]
+  validado: 2026-07-12

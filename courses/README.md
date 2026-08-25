@@ -1,44 +1,66 @@
 # 📇 Fichas detalhadas de cursos
 
-Esta pasta guarda **fichas completas** de cursos — com todos os campos que não cabem nas tabelas do README (carga horária, competências, pré-requisitos, tecnologias).
+Ficha é o aprofundamento de um recurso: carga horária, pré-requisitos,
+competências e tecnologias — o que não cabe numa linha de tabela.
 
-As tabelas do [README](../README.md) são o índice rápido; as fichas aqui são o aprofundamento. Nem todo curso tem ficha ainda — elas são criadas conforme a curadoria evolui e conforme a comunidade contribui.
+## Regra: ficha é obrigatória só para item do núcleo
 
-## 🧾 Modelo de ficha
+O [catálogo](../CATALOG.md) tem 160+ recursos. Escrever ficha para todos é
+trabalho que nunca termina e que ninguém lê. A regra deste repositório é:
 
-Ao criar uma ficha nova, copie o modelo abaixo (arquivo `courses/<slug-do-curso>.md`). **Não invente dados** — deixe em branco o que não puder confirmar.
+> **Todo recurso citado como 🟥 Must em alguma [trilha](../paths/) precisa de ficha.
+> Os demais são opcionais.**
+
+Assim, oito a doze fichas cobrem o caminho crítico inteiro — que é onde o
+detalhe realmente importa para quem está decidindo o que fazer a seguir.
+
+Os campos rápidos (idioma, nível, tipo, certificado, carga, data de validação)
+ficam em [`../data/courses.yml`](../data/courses.yml) e aparecem
+automaticamente no [catálogo](../CATALOG.md). **A ficha não repete esses campos
+— ela os aprofunda.**
+
+## 🧾 Modelo
 
 ```markdown
 # Nome do Curso
 
 - **Fornecedor:**
 - **Link oficial:**
-- **Idioma:** Português | Inglês | Espanhol
-- **Nível:** Iniciante | Intermediário | Avançado
-- **Carga horária:**            # ex: ~15h — deixe vazio se não souber
-- **Certificado:** Sim | Não
-- **Gratuito:** 100% Gratuito | Audit | Freemium
-- **Categoria:**
+- **id no catálogo:**          # o mesmo id de data/courses.yml
+- **Carga horária:**           # deixe vazio se não puder confirmar
 - **Última validação:** AAAA-MM-DD
 
 ## Descrição
-<!-- 2-3 frases sobre o curso. -->
+<!-- 2-3 frases. -->
 
 ## Pré-requisitos
-<!-- ex: Linux básico, lógica de programação. -->
+<!-- Com o degrau de PREREQUISITES.md quando fizer sentido. -->
 
 ## Competências desenvolvidas
-<!-- o que a pessoa sai sabendo. -->
+<!-- O que a pessoa sai sabendo FAZER. -->
+
+## Em quais trilhas aparece
+<!-- E com que peso: Must / Should / Nice. -->
 
 ## Tecnologias abordadas
-<!-- ex: Burp Suite, Python, Docker. -->
-
 ## Tags
-<!-- ex: web, sqli, owasp. -->
 ```
+
+> ⚠️ **Não invente dados.** Se não tiver certeza de um campo, deixe em branco.
+> É melhor um campo vazio do que uma informação errada — foi exatamente uma
+> informação desatualizada que fez este repositório recomendar por meses uma
+> certificação que já tinha deixado de ser gratuita.
 
 ## Fichas disponíveis
 
-- [Developing Secure Software (LFD121)](developing-secure-software-lfd121.md)
-- [Blue Team Junior Analyst Pathway (BTJA)](btja-blue-team-junior-analyst.md)
+**Núcleo (obrigatórias)**
+
+- [Conceitos Básicos de Redes — Cisco](cisco-networking-basics.md)
+- [Linux 100: Fundamentals — TCM Security](tcm-linux-100.md)
+- [OverTheWire — Bandit](overthewire-bandit.md)
+- [Introdução à Cibersegurança — Cisco](cisco-intro-ciberseguranca.md)
+- [Active Directory Domain Services — Microsoft Learn](mslearn-active-directory.md)
 - [Cyber Security 101 — TryHackMe](tryhackme-cyber-security-101.md)
+- [Blue Team Junior Analyst (BTJA) — Centri](btja-blue-team-junior-analyst.md)
+- [Developing Secure Software (LFD121) — OpenSSF](developing-secure-software-lfd121.md)
+- [Cyber Threat Intelligence 101 — arcX](arcx-cti-101.md)

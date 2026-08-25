@@ -15,11 +15,36 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+
+      # Aceitamos apenas 2xx e redirecionamentos permanentes (301/308).
+      #
+      # 302/307 ficaram DE FORA de propósito: um redirecionamento temporário é
+      # exatamente o que acontece quando um fornecedor muda de marca ou joga o
+      # curso para uma página genérica. Foi assim que "Security Blue Team ->
+      # Centri" e "cloudskillsboost.google -> skills.google" passaram meses sem
+      # ser notados, com o badge verde.
+      #
+      # 403 também saiu: página bloqueada por Cloudflare, geobloqueio ou paywall
+      # NÃO é um link saudável. Se um fornecedor legítimo devolver 403 para o
+      # runner, adicione o host em --exclude com um comentário explicando.
       - name: Verificar links (lychee)
         uses: lycheeverse/lychee-action@v2
         with:
           args: >-
             --verbose --no-progress --max-concurrency 8
-            --accept 200,206,301,302,307,308,403,429
+            --accept 200,206,301,308
+            --exclude-path ./CATALOG.md
             './**/*.md'
           fail: true
+
+      # CATALOG.md é gerado e contém todos os links do catálogo, inclusive os
+      # marcados "a validar", que podem responder 403 por exigirem login.
+      # Verificamos esses links em modo informativo, sem reprovar o build.
+      - name: Verificar links do catálogo (informativo)
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --verbose --no-progress --max-concurrency 8
+            --accept 200,206,301,302,307,308,403,429
+            './CATALOG.md'
+          fail: false
