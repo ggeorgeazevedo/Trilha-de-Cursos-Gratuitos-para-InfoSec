@@ -1,31 +1,37 @@
 name: Link Check
 
+# Este workflow responde UMA pergunta: "a URL ainda existe?".
+#
+# Ele NÃO responde "o curso continua gratuito?" — nenhum código HTTP carrega
+# essa informação. Para isso existem dois mecanismos humanos: o campo `validado`
+# em data/courses.yml e o issue template "curso virou pago".
+#
+# ── Por que ele NÃO reprova um pull request ────────────────────────────────
+# São 278 URLs de terceiros. Sempre haverá um site lento, um rate limit, um
+# bloqueio geográfico. Na execução #14, 1014 de 1016 verificações passaram e o
+# PR ficou vermelho porque escolavirtual.gov.br devolveu 504 naquele minuto —
+# um engasgo de servidor, não um link quebrado.
+#
+# Reprovar PR por causa disso ensina o mantenedor a ignorar o vermelho. Um CI
+# que se aprende a ignorar é pior do que CI nenhum, porque dá a sensação de
+# verificação sem a verificação.
+#
+# Então: no PR ele REPORTA (o resumo fica na aba Actions, com os links e os
+# redirecionamentos). Na execução semanal ele REPROVA — ali um link morto
+# persistente merece atenção de verdade, e um 504 aleatório já se resolveu.
+#
+# O gate determinístico de PR é o workflow "Consistência": dez segundos, sem
+# rede, sem falso positivo.
+
 on:
-  push:
-    branches: [main]
   pull_request:
+    branches: [main]
+  push:
     branches: [main]
   schedule:
     - cron: "0 8 * * 1"
   workflow_dispatch:
 
-# Este workflow responde UMA pergunta: "a URL ainda existe?".
-#
-# Ele NÃO consegue responder "o curso continua gratuito?" nem "o fornecedor
-# mudou de dono?" — nenhum código HTTP carrega essa informação. Para isso o
-# repositório usa dois mecanismos humanos:
-#   • o campo `validado` em data/courses.yml (data em que alguém confirmou a
-#     gratuidade na fonte oficial)
-#   • o issue template "curso virou pago"
-#
-# A lista de aceitação é deliberadamente tolerante: 302/307 são o comportamento
-# normal de quem redireciona por idioma ou região (Cisco, Microsoft Learn), e
-# 403/429 é o que muitos fornecedores devolvem para um runner de CI (Cloudflare,
-# rate limit, página atrás de login). Reprovar nesses códigos gera falso
-# positivo em massa e ensina o mantenedor a ignorar o badge — que é pior do que
-# não ter badge.
-#
-# O que sobra e realmente reprova: 404, 410, DNS que não resolve, timeout.
 jobs:
   linkcheck:
     runs-on: ubuntu-latest
@@ -39,6 +45,25 @@ jobs:
           args: >-
             --verbose --no-progress --max-concurrency 8
             --accept 200,206,301,302,307,308,403,429
-            --max-retries 2 --timeout 30
+            --max-retries 3 --timeout 45 --retry-wait-time 5
             './**/*.md'
-          fail: true
+          # reprova só na execução agendada e na manual; no PR apenas reporta
+          fail: ${{ github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' }}
+
+      - name: Como ler este relatório
+        if: always()
+        run: |
+          {
+            echo "### Como ler este relatório"
+            echo
+            echo "- **Errors** — links que não responderam. Um 504/timeout isolado"
+            echo "  costuma ser engasgo do servidor de terceiro; se repetir na"
+            echo "  execução semanal, aí é link morto e precisa sair do catálogo."
+            echo "- **Redirects** — leia a seta. **301/308 é permanente**: atualize a"
+            echo "  URL em \`data/courses.yml\` e rode \`scripts/build_catalog.py\`."
+            echo "  **302/307 é temporário**: NÃO atualize, o fornecedor pode voltar."
+            echo "  Mudança de domínio em 301 quase sempre é rebranding —"
+            echo "  foi assim que Security Blue Team → Centri foi descoberto."
+            echo "- Um curso que **virou pago** não aparece aqui."
+            echo "  [Avise por issue](https://github.com/ggeorgeazevedo/Trilha-de-Cursos-Gratuitos-para-InfoSec/issues/new?template=curso-virou-pago.yml)."
+          } >> "$GITHUB_STEP_SUMMARY"

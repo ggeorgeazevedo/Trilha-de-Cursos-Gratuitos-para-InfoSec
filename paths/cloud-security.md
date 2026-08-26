@@ -47,7 +47,7 @@ gratuita", porque não é. Estude de graça, decida sobre o exame depois.
 |:--:|---|:--:|---|
 | 🟥 | **Um provedor de nuvem** — computação, rede, storage, identidade | 4 | [Cloud Fundamentals](https://www.eucapacito.com.br/cursos/cloud-fundamentals/) + [AWS Skill Builder](https://skillbuilder.aws/) ou [Google Skills](https://www.skills.google/) ou [Microsoft Learn](https://learn.microsoft.com/en-us/training/browse/?products=azure&subjects=security&resource_type=learning%20path) |
 | 🟥 | **IAM em nuvem** — política, papel, federação, menor privilégio | 5 | [Introdução a segurança, conformidade e identidade](https://learn.microsoft.com/en-us/training/paths/describe-concepts-of-security-compliance-identity/) |
-| 🟥 | **Modelo de responsabilidade compartilhada** — o que é seu e o que é do provedor | 4 | [Palo Alto — Free Digital Learning](https://learn.paloaltonetworks.com/) · procure *Fundamentals of Cloud Security* |
+| 🟥 | **Modelo de responsabilidade compartilhada** — o que é seu e o que é do provedor | 4 | [Palo Alto — Free Digital Learning](https://learn.paloaltonetworks.com/learn) · procure *Fundamentals of Cloud Security* |
 | 🟥 | **Postura e configuração segura** — o que auditar e como corrigir | 4 | [Trivy](https://trivy.dev/docs) + conta própria + [NIST CSF 2.0](https://www.nist.gov/cyberframework) |
 | 🟥 | **Logging em nuvem** — o que é registrado, onde e por quanto tempo | 4 | A plataforma escolhida + [Splunk — cursos gratuitos](https://www.splunk.com/en_us/training/free-courses/overview.html) |
 | 🟥 | **Infraestrutura como código** — ler, revisar e escanear | 3 | [Trivy](https://trivy.dev/docs) + prática |
@@ -69,7 +69,7 @@ gratuita", porque não é. Estude de graça, decida sobre o exame depois.
 
 ### Segurança aplicada à nuvem
 
-- **[Palo Alto — Free Digital Learning](https://learn.paloaltonetworks.com/)** 🇺🇸 · procure *Fundamentals of Cloud Security*, com certificado
+- **[Palo Alto — Free Digital Learning](https://learn.paloaltonetworks.com/learn)** 🇺🇸 · procure *Fundamentals of Cloud Security*, com certificado
 - **[API Security in the World of DevSecOps](https://www.apisecuniversity.com/courses/api-security-devsecops)** — APIsec 🇺🇸 · a nuvem é feita de APIs
 - **[NIST Cybersecurity Framework 2.0](https://www.nist.gov/cyberframework)** 📖 · a linguagem em que você vai reportar postura
 

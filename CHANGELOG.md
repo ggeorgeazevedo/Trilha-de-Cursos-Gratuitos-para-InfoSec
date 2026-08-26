@@ -3,6 +3,43 @@
 Todas as mudanças relevantes deste projeto são documentadas aqui.
 O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 
+## [2.0.2] — 2026-08-26
+
+### Corrigido
+
+- **Três fornecedores mudaram de endereço em definitivo (301)** — descobertos
+  no relatório de redirecionamento do próprio lychee:
+  `www.mobilehackinglab.com` → `academy.mobilehackinglab.com` (5 cursos),
+  `solyd.com.br/treinamentos/` → `solyd.com.br/cursos/` (2 cursos),
+  `learn.paloaltonetworks.com/` → `/learn`.
+- **APIsec University, Trivy e HackerOne NÃO foram alterados de propósito.**
+  Eles respondem 302/307, que é redirecionamento **temporário** — reescrever a
+  URL canônica por causa de um sinal temporário quebra o link se o fornecedor
+  voltar atrás.
+
+### Alterado
+
+- **O `link-check` deixou de reprovar pull request.** Na execução #14 ele
+  verificou 1016 links, 1014 passaram, e o PR ficou vermelho porque
+  `escolavirtual.gov.br` devolveu 504 naquele minuto. Com 278 URLs de terceiros
+  isso vai acontecer sempre, e um CI que se aprende a ignorar é pior que CI
+  nenhum. Agora ele **reporta no PR** e **reprova na execução semanal**, onde
+  um link morto persistente merece atenção e um 504 aleatório já se resolveu.
+  O gate determinístico de PR passa a ser o workflow *Consistência*.
+- Mais tolerância a lentidão: `--max-retries 3 --timeout 45 --retry-wait-time 5`.
+- O relatório ganhou um resumo explicando **como lê-lo** — sobretudo a
+  diferença entre 301 e 302, que é o que separa rebranding de ruído.
+
+### Removido
+
+- **`redirect-watch.yml` e `scripts/check_redirects.py`**, adicionados na 2.0.1.
+  O lychee já reporta os redirecionamentos, com domínio de origem e de destino,
+  sem código adicional. O script era código de rede não testado duplicando uma
+  função que a ferramenta já tinha — a versão 2.0.1 acrescentou complexidade
+  em vez de ler direito o relatório que já existia.
+
+---
+
 ## [2.0.1] — 2026-08-25
 
 ### Corrigido

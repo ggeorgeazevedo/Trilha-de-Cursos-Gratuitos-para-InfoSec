@@ -124,7 +124,7 @@ O item 5 é o que impressiona: mostra método, não sorte.
 
 - **[Pentest](pentest.md)** — a trilha completa; bug bounty é um recorte dela
 - **[AppSec](appsec.md)** — entender como o bug nasce faz você achar mais rápido
-- **Automação de recon** — [Python Básico](https://solyd.com.br/treinamentos/python-basico/) 🇧🇷
+- **Automação de recon** — [Python Básico](https://solyd.com.br/cursos/python-basico/) 🇧🇷
 - **Escolher um nicho** — web, API, mobile ou nuvem. Generalista compete com todo mundo
 
 ---
@@ -133,7 +133,7 @@ O item 5 é o que impressiona: mostra método, não sorte.
 
 **Não é caminho crítico.**
 
-- 🟨 **Mobile** — [Free Android Application Security](https://www.mobilehackinglab.com/course/free-android-application-security-course) · [Hextree](https://app.hextree.io/map/android)
+- 🟨 **Mobile** — [Free Android Application Security](https://academy.mobilehackinglab.com/course/free-android-application-security-course) · [Hextree](https://app.hextree.io/map/android)
 - 🟨 **[Securing API Servers](https://www.apisecuniversity.com/courses/securing-api-servers)** — APIsec 🇺🇸
 - ⬜ **Engenharia reversa** — [trilha de Malware/RE](malware-re.md), para bugs em binário
 

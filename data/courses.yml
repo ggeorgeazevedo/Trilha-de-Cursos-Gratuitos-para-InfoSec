@@ -288,7 +288,7 @@
 - id: solyd-python-basico
   nome: Python Básico
   fornecedor: Solyd Offensive Security
-  url: https://solyd.com.br/treinamentos/python-basico/
+  url: https://solyd.com.br/cursos/python-basico/
   papel: curso
   idioma: [pt]
   nivel: iniciante
@@ -718,7 +718,7 @@
 - id: solyd-intro-hacking-pentest
   nome: Introdução ao Hacking e Pentest 2.0
   fornecedor: Solyd Offensive Security
-  url: https://solyd.com.br/treinamentos/introducao-ao-hacking-e-pentest-2/
+  url: https://solyd.com.br/cursos/introducao-ao-hacking-e-pentest-2/
   papel: curso
   idioma: [pt]
   nivel: iniciante
@@ -759,7 +759,7 @@
 - id: mhl-android-free
   nome: Free Android Application Security / Pentest
   fornecedor: Mobile Hacking Lab
-  url: https://www.mobilehackinglab.com/course/free-android-application-security-course
+  url: https://academy.mobilehackinglab.com/course/free-android-application-security-course
   papel: curso
   idioma: [en]
   nivel: intermediario
@@ -772,7 +772,7 @@
 - id: mhl-ios-free
   nome: Free iOS Application Security / Pentest
   fornecedor: Mobile Hacking Lab
-  url: https://www.mobilehackinglab.com/course/free-ios-application-security-course
+  url: https://academy.mobilehackinglab.com/course/free-ios-application-security-course
   papel: curso
   idioma: [en]
   nivel: intermediario
@@ -785,7 +785,7 @@
 - id: mhl-android-frida
   nome: Android Frida Labs
   fornecedor: Mobile Hacking Lab
-  url: https://www.mobilehackinglab.com/course/android-frida-labs
+  url: https://academy.mobilehackinglab.com/course/android-frida-labs
   papel: lab
   idioma: [en]
   nivel: avancado
@@ -798,7 +798,7 @@
 - id: mhl-offensive-android
   nome: Offensive Android Programming
   fornecedor: Mobile Hacking Lab
-  url: https://www.mobilehackinglab.com/course/offensive-android-programming
+  url: https://academy.mobilehackinglab.com/course/offensive-android-programming
   papel: curso
   idioma: [en]
   nivel: avancado
@@ -811,7 +811,7 @@
 - id: mhl-offensive-ios
   nome: Offensive iOS Programming
   fornecedor: Mobile Hacking Lab
-  url: https://www.mobilehackinglab.com/course/offensive-ios-programming
+  url: https://academy.mobilehackinglab.com/course/offensive-ios-programming
   papel: curso
   idioma: [en]
   nivel: avancado
@@ -1036,7 +1036,7 @@
 - id: paloalto-learn
   nome: "Palo Alto Networks — Free Digital Learning (Fundamentals of Network Security, of SOC, of Cloud Security)"
   fornecedor: Palo Alto Networks
-  url: https://learn.paloaltonetworks.com/
+  url: https://learn.paloaltonetworks.com/learn
   papel: plataforma
   idioma: [en]
   cert: sim

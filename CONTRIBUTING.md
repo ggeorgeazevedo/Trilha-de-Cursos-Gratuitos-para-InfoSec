@@ -136,8 +136,7 @@ Por isso o peso mora na trilha, e nunca no catálogo.
 
 | Workflow | Pergunta que ele responde |
 |---|---|
-| `link-check` | **A URL ainda existe?** Só isso. Aceita 302, 307, 403 e 429 de propósito: redirecionar por idioma e bloquear runner de CI é comportamento normal, e reprovar neles gera falso positivo em massa |
-| `redirect-watch` | **Algum recurso mudou de domínio?** Compara o host final com o de origem — é o sinal real de rebranding. Informativo, roda semanalmente, nunca reprova PR |
+| `link-check` | **A URL ainda existe?** Só isso. No PR ele **reporta e não reprova** — são 278 URLs de terceiros, e um 504 aleatório não pode travar a revisão. Na execução semanal ele reprova. O relatório traz também os **redirecionamentos**: 301 é permanente (atualize a URL), 302/307 é temporário (não atualize) |
 | `consistency` | `CATALOG.md` está em dia com o YAML? Toda trilha cita recursos que existem no catálogo? Alguma trilha passou de 6 Must? Alguma trilha depende de um recurso `a_validar`? |
 
 Toda contribuição passa por revisão. Seja gentil, específico e cite a fonte

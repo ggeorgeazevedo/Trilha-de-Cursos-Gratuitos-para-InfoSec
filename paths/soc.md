@@ -85,7 +85,7 @@ linha de CI/CD para SOC é **1**.
 
 - **[Detecting Web Attacks](https://app.letsdefend.io/training/lessons/web-attacks-101)** — LetsDefend 🇺🇸 · reconhecer SQLi e XSS **no log**, que é diferente de explorá-los
 - **[Network Fundamentals](https://app.letsdefend.io/training/lessons/network-fundamentals)** — LetsDefend 🇺🇸 · o recorte de redes que o SOC usa
-- **[Palo Alto — Free Digital Learning](https://learn.paloaltonetworks.com/)** 🇺🇸 · procure *Fundamentals of SOC*, com certificado
+- **[Palo Alto — Free Digital Learning](https://learn.paloaltonetworks.com/learn)** 🇺🇸 · procure *Fundamentals of SOC*, com certificado
 
 > ⚠️ Os cursos da Cybrary que apareciam nesta trilha saíram: desde
 > **24/07/2025** só o primeiro curso de cada trilha da Cybrary é gratuito.

@@ -116,7 +116,7 @@ Todos os recursos gratuitos catalogados pelo projeto, agrupados por assunto.
 | 📘 | [Programming 100: Fundamentals](https://tcm-sec.com/academy/programming-100-fundamentals/) | TCM Security | 🇺🇸 | 🟢 | ✅ | 💯 | — | 2026-07-12 |
 | 📘 | [Python 3 — Mundo 1](https://www.cursoemvideo.com/curso/python-3-mundo-1/) | Curso em Vídeo | 🇧🇷 | 🟢 | ❌ | 🎧 | — | 2026-07-12 |
 | 📘 | [Python 3 — Mundo 2](https://www.cursoemvideo.com/curso/python-3-mundo-2/) | Curso em Vídeo | 🇧🇷 | 🟢 | ❌ | 🎧 | — | 2026-07-12 |
-| 📘 | [Python Básico](https://solyd.com.br/treinamentos/python-basico/) | Solyd Offensive Security | 🇧🇷 | 🟢 | ✅ | 💯 | — | 2026-07-12 |
+| 📘 | [Python Básico](https://solyd.com.br/cursos/python-basico/) | Solyd Offensive Security | 🇧🇷 | 🟢 | ✅ | 💯 | — | 2026-07-12 |
 | 📘 | [CC50: Introdução à Ciência da Computação](https://materiais.napratica.org.br/cc50)<br><sub>É o CS50x dublado/legendado em português. Escolha um dos dois, não os dois.</sub> | Fundação Estudar (CS50 em português) | 🇧🇷 | 🟡 | — | 🎧 | — | 2026-07-12 |
 | 📘 | [CS50x: Introduction to Computer Science](https://cs50.harvard.edu/x/)<br><sub>Mesmo curso que o CC50, em inglês. Opcional mas transformador: ensina memória, ponteiros e algoritmos — a base que faz buffer overflow e deserialização fazerem sentido depois.</sub> | Harvard University | 🇺🇸 | 🟡 | — | 🎧 | — | 2026-07-12 |
 | 📘 | [PowerShell for Security Professionals](https://app.cybrary.it/browse/course/powershell-for-security-professionals) **`a validar`** | Cybrary | 🇺🇸 | 🟡 | — | 🔓 | — | 2025-07-24 |
@@ -171,7 +171,7 @@ Todos os recursos gratuitos catalogados pelo projeto, agrupados por assunto.
 | 📘 | [Defensive Security and Cyber Risk](https://app.cybrary.it/browse/course/defensive-security-and-cyber-risk) **`a validar`** | Cybrary | 🇺🇸 | 🟡 | — | 🔓 | — | 2025-07-24 |
 | 📘 | [Defensive Security Operations](https://app.cybrary.it/browse/course/defensive-security-operations) **`a validar`** | Cybrary | 🇺🇸 | 🟡 | — | 🔓 | — | 2025-07-24 |
 | 📘 | [Detecting Web Attacks](https://app.letsdefend.io/training/lessons/web-attacks-101) | LetsDefend | 🇺🇸 | 🟡 | — | 🔓 | — | 2026-08-25 |
-| 🏛️ | [Palo Alto Networks — Free Digital Learning (Fundamentals of Network Security, of SOC, of Cloud Security)](https://learn.paloaltonetworks.com/)<br><sub>Portal de módulos gratuitos com avaliação e certificado. Procure lá dentro por 'Fundamentals of' — cada um é um curso separado.</sub> | Palo Alto Networks | 🇺🇸 | — | ✅ | 💯 | — | 2026-08-25 |
+| 🏛️ | [Palo Alto Networks — Free Digital Learning (Fundamentals of Network Security, of SOC, of Cloud Security)](https://learn.paloaltonetworks.com/learn)<br><sub>Portal de módulos gratuitos com avaliação e certificado. Procure lá dentro por 'Fundamentals of' — cada um é um curso separado.</sub> | Palo Alto Networks | 🇺🇸 | — | ✅ | 💯 | — | 2026-08-25 |
 
 ## 📊 SIEM, SOAR e Detection Engineering
 
@@ -219,7 +219,7 @@ Todos os recursos gratuitos catalogados pelo projeto, agrupados por assunto.
 
 | | Recurso | Fornecedor | Idioma | Nível | Cert. | Tipo | Carga | Validado |
 |:--:|---|---|:--:|:--:|:--:|:--:|:--:|:--:|
-| 📘 | [Introdução ao Hacking e Pentest 2.0](https://solyd.com.br/treinamentos/introducao-ao-hacking-e-pentest-2/) | Solyd Offensive Security | 🇧🇷 | 🟢 | ✅ | 💯 | — | 2026-07-12 |
+| 📘 | [Introdução ao Hacking e Pentest 2.0](https://solyd.com.br/cursos/introducao-ao-hacking-e-pentest-2/) | Solyd Offensive Security | 🇧🇷 | 🟢 | ✅ | 💯 | — | 2026-07-12 |
 | 📘 | [Introdução ao Pentest na Prática](https://desecsecurity.com/curso/introducao-pentest) | Desec Security | 🇧🇷 | 🟢 | ✅ | 💯 | — | 2026-07-12 |
 | 📘 | [API Penetration Testing](https://www.apisecuniversity.com/courses/api-penetration-testing) | APIsec University | 🇺🇸 | 🟡 | ✅ | 💯 | — | 2026-07-12 |
 | 📘 | [Offensive Security Operations](https://app.cybrary.it/browse/course/offensive-security-operations) **`a validar`** | Cybrary | 🇺🇸 | 🟡 | — | 🔓 | — | 2025-07-24 |
@@ -238,11 +238,11 @@ Todos os recursos gratuitos catalogados pelo projeto, agrupados por assunto.
 
 | | Recurso | Fornecedor | Idioma | Nível | Cert. | Tipo | Carga | Validado |
 |:--:|---|---|:--:|:--:|:--:|:--:|:--:|:--:|
-| 📘 | [Free Android Application Security / Pentest](https://www.mobilehackinglab.com/course/free-android-application-security-course) | Mobile Hacking Lab | 🇺🇸 | 🟡 | — | 💯 | — | 2026-07-12 |
-| 📘 | [Free iOS Application Security / Pentest](https://www.mobilehackinglab.com/course/free-ios-application-security-course) | Mobile Hacking Lab | 🇺🇸 | 🟡 | — | 💯 | — | 2026-07-12 |
-| 📘 | [Offensive Android Programming](https://www.mobilehackinglab.com/course/offensive-android-programming) | Mobile Hacking Lab | 🇺🇸 | 🔴 | — | 💯 | — | 2026-07-12 |
-| 📘 | [Offensive iOS Programming](https://www.mobilehackinglab.com/course/offensive-ios-programming) | Mobile Hacking Lab | 🇺🇸 | 🔴 | — | 💯 | — | 2026-07-12 |
-| 🧪 | [Android Frida Labs](https://www.mobilehackinglab.com/course/android-frida-labs) | Mobile Hacking Lab | 🇺🇸 | 🔴 | — | 💯 | — | 2026-07-12 |
+| 📘 | [Free Android Application Security / Pentest](https://academy.mobilehackinglab.com/course/free-android-application-security-course) | Mobile Hacking Lab | 🇺🇸 | 🟡 | — | 💯 | — | 2026-07-12 |
+| 📘 | [Free iOS Application Security / Pentest](https://academy.mobilehackinglab.com/course/free-ios-application-security-course) | Mobile Hacking Lab | 🇺🇸 | 🟡 | — | 💯 | — | 2026-07-12 |
+| 📘 | [Offensive Android Programming](https://academy.mobilehackinglab.com/course/offensive-android-programming) | Mobile Hacking Lab | 🇺🇸 | 🔴 | — | 💯 | — | 2026-07-12 |
+| 📘 | [Offensive iOS Programming](https://academy.mobilehackinglab.com/course/offensive-ios-programming) | Mobile Hacking Lab | 🇺🇸 | 🔴 | — | 💯 | — | 2026-07-12 |
+| 🧪 | [Android Frida Labs](https://academy.mobilehackinglab.com/course/android-frida-labs) | Mobile Hacking Lab | 🇺🇸 | 🔴 | — | 💯 | — | 2026-07-12 |
 | 🏛️ | [Mapa de cursos Android](https://app.hextree.io/map/android) | Hextree.io | 🇺🇸 | — | — | 🔓 | — | 2026-07-12 |
 
 ## 🧬 Reverse Engineering e Malware
