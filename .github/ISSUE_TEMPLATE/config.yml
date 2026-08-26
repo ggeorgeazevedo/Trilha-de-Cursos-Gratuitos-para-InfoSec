@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 🧭 Não sei por onde começar
+    url: https://github.com/ggeorgeazevedo/Trilha-de-Cursos-Gratuitos-para-InfoSec/blob/main/START-HERE.md
+    about: Três perguntas, cinco minutos — e você sai sabendo o que estudar e o que ignorar.
+  - name: 📚 Procurando um recurso específico
+    url: https://github.com/ggeorgeazevedo/Trilha-de-Cursos-Gratuitos-para-InfoSec/blob/main/CATALOG.md
+    about: O catálogo completo, com papel, idioma, nível e data de validação de cada item.

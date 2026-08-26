@@ -1,0 +1,37 @@
+name: Consistência
+
+# O link check responde "a URL abre?".
+# Este workflow responde "o repositório continua fazendo sentido por dentro?".
+#
+# Pega automaticamente as três falhas que a auditoria de agosto/2026 achou à mão:
+#   1. trilha citando curso que não existe no catálogo
+#   2. trilha marcando como obrigatório um recurso de gratuidade duvidosa
+#   3. trilha com mais de 6 itens Must
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  consistencia:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependências
+        run: pip install pyyaml
+
+      - name: CATALOG.md está em dia com data/courses.yml?
+        run: python3 scripts/build_catalog.py --check
+
+      - name: Trilhas, catálogo e pesos são consistentes?
+        run: python3 scripts/check_consistency.py

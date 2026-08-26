@@ -1,0 +1,139 @@
+name: 💡 Sugerir um recurso
+description: Sugira um curso, laboratório ou referência gratuita para o catálogo
+title: "[RECURSO] Nome — Fornecedor"
+labels: ["sugestão"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Antes de enviar, confira os [critérios de inclusão](../blob/main/CONTRIBUTING.md).
+        Em resumo: **oficial, gratuito, atualizado e com link direto funcionando.**
+
+        **Não invente dados.** Se não souber um campo, deixe em branco — é melhor
+        um campo vazio do que uma informação errada.
+
+  - type: input
+    id: nome
+    attributes:
+      label: Nome oficial
+    validations:
+      required: true
+
+  - type: input
+    id: url
+    attributes:
+      label: Link direto
+      description: A página **do recurso**, não a home do fornecedor nem uma busca.
+      placeholder: "https://..."
+    validations:
+      required: true
+
+  - type: input
+    id: fornecedor
+    attributes:
+      label: Fornecedor
+    validations:
+      required: true
+
+  - type: dropdown
+    id: papel
+    attributes:
+      label: Papel
+      description: O que a pessoa faz com isso.
+      options:
+        - 📘 Curso — tem começo, meio e fim; você conclui
+        - 🧪 Lab — você faz, não assiste
+        - 📖 Referência — você consulta, nunca termina
+        - 🏛️ Plataforma — é um catálogo de terceiros
+    validations:
+      required: true
+
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Modelo de acesso
+      options:
+        - 💯 100% gratuito
+        - 🎧 Audit (grátis, sem certificado)
+        - 🔓 Freemium (parte relevante é grátis)
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: idioma
+    attributes:
+      label: Idioma
+      options:
+        - label: 🇧🇷 Português
+        - label: 🇺🇸 Inglês
+        - label: 🇪🇸 Espanhol
+
+  - type: dropdown
+    id: nivel
+    attributes:
+      label: Nível
+      options:
+        - 🟢 Iniciante
+        - 🟡 Intermediário
+        - 🔴 Avançado
+        - Não se aplica (referência ou plataforma)
+
+  - type: dropdown
+    id: cert
+    attributes:
+      label: Certificado
+      options:
+        - "Sim"
+        - "Não"
+        - Varia / não confirmado
+
+  - type: input
+    id: horas
+    attributes:
+      label: Carga horária (só se puder confirmar)
+      placeholder: "~15h — deixe em branco se não souber"
+
+  - type: textarea
+    id: porque
+    attributes:
+      label: Por que vale a pena
+      description: E, principalmente — **qual recurso já existente ele substitui ou complementa?**
+      placeholder: |
+        O catálogo já tem X para o mesmo assunto. Este é melhor porque...
+        (ou: este cobre um assunto que hoje não existe no catálogo, que é...)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: trilha
+    attributes:
+      label: Em qual trilha ele entraria
+      options:
+        - Base Comum
+        - SOC / Blue Team
+        - GRC
+        - Threat Intelligence
+        - AppSec
+        - Pentest
+        - Cloud Security
+        - DevSecOps
+        - IAM
+        - Bug Bounty
+        - DFIR
+        - Malware / Reverse Engineering
+        - AI & LLM Security
+        - Nenhuma — só catálogo
+
+  - type: checkboxes
+    id: confirmacoes
+    attributes:
+      label: Confirmações
+      options:
+        - label: É **oficial** (não é reupload nem pirataria)
+          required: true
+        - label: Eu **abri o link em aba anônima** e o conteúdo está acessível sem pagar
+          required: true
+        - label: O recurso **ainda existe e está ativo**
+          required: true
+        - label: Não inventei nenhum campo — o que eu não sabia, deixei em branco
+          required: true

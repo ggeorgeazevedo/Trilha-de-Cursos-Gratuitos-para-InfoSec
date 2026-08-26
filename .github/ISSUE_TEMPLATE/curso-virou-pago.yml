@@ -1,0 +1,69 @@
+name: 💸 Um curso virou pago (ou sumiu)
+description: A contribuição mais valiosa deste repositório. Avise se algo deixou de ser gratuito.
+title: "[PAGO] Nome do recurso — Fornecedor"
+labels: ["gratuidade", "prioridade-alta"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Obrigado.** Este é o tipo de issue que mais protege quem está começando.
+
+        Um link que responde 200 não prova que o curso continua gratuito — e foi
+        exatamente assim que este repositório recomendou por meses uma certificação
+        que tinha deixado de ser grátis. Nenhuma automação pega isso. Você pega.
+
+  - type: input
+    id: recurso
+    attributes:
+      label: Qual recurso
+      placeholder: "Nome do curso — Fornecedor"
+    validations:
+      required: true
+
+  - type: input
+    id: url
+    attributes:
+      label: Link
+      placeholder: "https://..."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: situacao
+    attributes:
+      label: O que aconteceu
+      options:
+        - Virou totalmente pago
+        - Só uma parte continua gratuita
+        - O certificado virou pago (o conteúdo continua grátis)
+        - Exige cartão de crédito para acessar
+        - Saiu do ar / foi descontinuado
+        - Mudou de endereço ou de marca
+        - Outro
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidencia
+    attributes:
+      label: Como você confirmou
+      description: Aba anônima, página de preços, aviso do fornecedor, captura de tela — o que tiver.
+      placeholder: |
+        Abri em aba anônima e apareceu a tela de assinatura.
+        A página de preços agora mostra US$ ... para este curso.
+    validations:
+      required: true
+
+  - type: input
+    id: quando
+    attributes:
+      label: Quando você verificou (AAAA-MM-DD)
+      placeholder: "2026-08-25"
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternativa
+    attributes:
+      label: Conhece uma alternativa gratuita? (opcional)
+      description: Se souber de outro recurso oficial e gratuito que cubra o mesmo conteúdo, diga qual.
