@@ -30,7 +30,7 @@ Todos os recursos gratuitos catalogados pelo projeto, agrupados por assunto.
 
 > ⚠️ Linhas marcadas **`a validar`** têm gratuidade em dúvida e **não podem ser
 > citadas como obrigatórias em nenhuma trilha**. Confirmou que um deles está
-> pago? [Abra uma issue](../../issues/new?template=curso-virou-pago.yml).
+> pago? [Abra uma issue](https://github.com/ggeorgeazevedo/Trilha-de-Cursos-Gratuitos-para-InfoSec/issues/new?template=curso-virou-pago.yml).
 
 
 ## Índice

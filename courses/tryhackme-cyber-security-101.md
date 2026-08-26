@@ -33,7 +33,7 @@ Nenhum — feito para iniciantes absolutos. Leitura em inglês ajuda muito.
 
 **Freemium.** Boa parte do conteúdo introdutório é gratuita; algumas salas
 exigem assinatura. O acesso gratuito pode mudar — se você encontrar conteúdo que
-virou pago, [avise](../../issues/new?template=curso-virou-pago.yml).
+virou pago, [avise](https://github.com/ggeorgeazevedo/Trilha-de-Cursos-Gratuitos-para-InfoSec/issues/new?template=curso-virou-pago.yml).
 
 ## Competências desenvolvidas
 

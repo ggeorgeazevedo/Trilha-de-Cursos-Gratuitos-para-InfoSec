@@ -9,6 +9,10 @@ de agosto/2026 encontrou à mão:
   2. trilha marca como obrigatório um recurso cuja gratuidade está em dúvida
      (o Nível 1 do antigo roadmaps/grc.md eram dois cursos Cybrary)
   3. trilha com Must demais — o limite de 6 é o mecanismo antiparalisia
+  4. link relativo que não existe como arquivo
+     (`../../issues/new?template=...` funciona na interface do GitHub mas NÃO
+      é um caminho de arquivo — o link check reprova, e essa checagem pega
+      antes de chegar lá)
 
 Uso:  python3 scripts/check_consistency.py
 """
@@ -46,6 +50,8 @@ ALLOW_PREFIX = (
 )
 
 LINK_RE = re.compile(r"\[[^\]]*\]\((https?://[^)\s]+)\)")
+# LINK_RE só casa URL externa; esta casa QUALQUER alvo de link, inclusive relativo
+LINK_ANY_RE = re.compile(r"\[[^\]]*\]\(([^)\s]+)\)")
 
 SECOES_OBRIGATORIAS = [
     "## ⚠️ Antes de começar",
@@ -87,6 +93,21 @@ def main() -> int:
                     f"{rel}: link fora do catálogo -> {url}\n"
                     f"    adicione o recurso em data/courses.yml "
                     f"(ou a URL a ALLOW_PREFIX, se não for um recurso de estudo)"
+                )
+
+        # --- 1b. todo link relativo tem que existir como arquivo ou pasta ----
+        for alvo in LINK_ANY_RE.findall(texto):
+            if re.match(r"^(https?|mailto):", alvo) or alvo.startswith("#"):
+                continue
+            caminho = alvo.split("#")[0]
+            if not caminho:
+                continue
+            if not (f.parent / caminho).exists():
+                erros.append(
+                    f"{rel}: link relativo não existe -> {alvo}\n"
+                    f"    links como '../../issues/new?template=...' funcionam na\n"
+                    f"    interface do GitHub, mas NÃO são caminhos de arquivo.\n"
+                    f"    Use a URL absoluta do repositório."
                 )
 
         if f.name == "_template.md" or rel.parts[0] != "paths":

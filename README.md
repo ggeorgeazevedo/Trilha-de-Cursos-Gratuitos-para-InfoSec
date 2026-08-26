@@ -102,8 +102,8 @@ Os oito estão detalhados, com ordem e critérios de avanço, em **[FOUNDATIONS.
 Sugestões são muito bem-vindas — leia os critérios em **[CONTRIBUTING.md](CONTRIBUTING.md)**.
 Em resumo: só entram recursos **oficiais, gratuitos, atualizados e sem link quebrado**.
 
-- 💡 [Sugerir um recurso](../../issues/new?template=sugerir-curso.yml)
-- 💸 [Avisar que um curso virou pago](../../issues/new?template=curso-virou-pago.yml) — este é o mais valioso de todos
+- 💡 [Sugerir um recurso](https://github.com/ggeorgeazevedo/Trilha-de-Cursos-Gratuitos-para-InfoSec/issues/new?template=sugerir-curso.yml)
+- 💸 [Avisar que um curso virou pago](https://github.com/ggeorgeazevedo/Trilha-de-Cursos-Gratuitos-para-InfoSec/issues/new?template=curso-virou-pago.yml) — este é o mais valioso de todos
 - 🛠️ O catálogo é gerado a partir de [`data/courses.yml`](data/courses.yml). Edite o YAML, não o `CATALOG.md`.
 
 ## 📄 Licença
@@ -120,5 +120,5 @@ que disponibilizam educação de qualidade **gratuitamente**.
 
 <div align="center">
 <sub>Mantido com 💜 pela comunidade. Um curso virou pago ou mudou de endereço?<br>
-<a href="../../issues/new?template=curso-virou-pago.yml">Avise — é a contribuição que mais ajuda quem está começando.</a></sub>
+<a href="https://github.com/ggeorgeazevedo/Trilha-de-Cursos-Gratuitos-para-InfoSec/issues/new?template=curso-virou-pago.yml">Avise — é a contribuição que mais ajuda quem está começando.</a></sub>
 </div>

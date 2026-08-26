@@ -17,7 +17,7 @@ trilha é uma decisão pedagógica, e ela custa o tempo de estudo de outra pesso
 ## 🥇 A contribuição mais valiosa
 
 **Avisar que um recurso deixou de ser gratuito.**
-➡️ [Abrir issue "curso virou pago"](../../issues/new?template=curso-virou-pago.yml)
+➡️ [Abrir issue "curso virou pago"](https://github.com/ggeorgeazevedo/Trilha-de-Cursos-Gratuitos-para-InfoSec/issues/new?template=curso-virou-pago.yml)
 
 Um link que responde HTTP 200 não prova nada sobre gratuidade. Foi exatamente
 assim que este repositório recomendou por meses uma certificação que já tinha

@@ -27,7 +27,7 @@ evidência que você tiver.
 Um recurso que **deixou de ser gratuito** não é um problema de segurança, e sim
 de veracidade do catálogo — e é importante do mesmo jeito.
 Use o formulário próprio:
-[💸 um curso virou pago](../../issues/new?template=curso-virou-pago.yml).
+[💸 um curso virou pago](https://github.com/ggeorgeazevedo/Trilha-de-Cursos-Gratuitos-para-InfoSec/issues/new?template=curso-virou-pago.yml).
 
 ## Segurança de quem usa o repositório
 

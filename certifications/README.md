@@ -43,7 +43,7 @@ Estas **não** são certificações gratuitas. O material de estudo é livre; a 
 > Este repositório listava a CC como 100 % gratuita e a recomendava para
 > iniciantes. **Isso deixou de ser verdade e foi corrigido.** Se você encontrar
 > outro item da lista que virou pago,
-> [avise](../../issues/new?template=curso-virou-pago.yml) — é a contribuição
+> [avise](https://github.com/ggeorgeazevedo/Trilha-de-Cursos-Gratuitos-para-InfoSec/issues/new?template=curso-virou-pago.yml) — é a contribuição
 > que mais ajuda quem está começando.
 
 ---
